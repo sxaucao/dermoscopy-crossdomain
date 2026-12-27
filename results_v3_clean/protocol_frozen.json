@@ -1,0 +1,293 @@
+{
+  "frozen_at": "2026-12-26 20:19:12",
+  "protocol_version": "v3-preregistered-2026-12-26",
+  "code_sha256": {
+    "common.py": "a58d05d34d5e54770234877df7584cb3c822dcfda188906aee2c48984d824813",
+    "calibration_lib.py": "755cd24a37f89c0c6e79c1e022032edd99605b74bf595d8e663d5bff75b5992b",
+    "stats_bootstrap.py": "9e4be683427e6f660f1a7241cf58ad71ce15d6201b8385388eaa51b4426657c2",
+    "train_unified.py": "94ccbf9653eb27cb361bba29ce0a4ef2436bae9690cb85de01e1bcaa49c79577",
+    "model_families_v3.py": "27584699a54c9f13ea5b60520879707ce3217ff7a439f46f8d54a1b77772fdf5",
+    "stage_c_confirm_eval.py": "f30a83d1912e7e4ea6acec16f03fc1004105a178defdd5c6751effca65a577ec"
+  },
+  "confirm_split_arrays_sha256": "c24be8e23afab5db7df4d749d5b677c1709bbc475849c5cd6157da3f6cff969c",
+  "pi_train_source": [
+    0.11183225162256615,
+    0.6687468796804793,
+    0.049550673989016476,
+    0.032326510234648026,
+    0.11070893659510733,
+    0.012106839740389416,
+    0.01472790813779331
+  ],
+  "calibration_candidates_source_only": [
+    "smooth_logb_cv",
+    "prior_logit_tau",
+    "legacy_greedy_bdc",
+    "vector_scale_nll",
+    "raw",
+    "temp_nll"
+  ],
+  "source_val_nested_cv_per_family": {
+    "ref_single": {
+      "smooth_logb_cv": {
+        "oof_bacc": 0.7351748961362994,
+        "oof_macro_f1": 0.6113991222255777
+      },
+      "prior_logit_tau": {
+        "oof_bacc": 0.7195738502130137,
+        "oof_macro_f1": 0.5724022147501221
+      },
+      "legacy_greedy_bdc": {
+        "oof_bacc": 0.7023661670827034,
+        "oof_macro_f1": 0.593122209087655
+      },
+      "vector_scale_nll": {
+        "oof_bacc": 0.6032258408021737,
+        "oof_macro_f1": 0.5776512056976884
+      }
+    },
+    "M2_ref_subval": {
+      "smooth_logb_cv": {
+        "oof_bacc": 0.7162557603686289,
+        "oof_macro_f1": 0.6057476434426432
+      },
+      "prior_logit_tau": {
+        "oof_bacc": 0.7228465208335676,
+        "oof_macro_f1": 0.5597937934867347
+      },
+      "legacy_greedy_bdc": {
+        "oof_bacc": 0.7085240496359569,
+        "oof_macro_f1": 0.586999684197511
+      },
+      "vector_scale_nll": {
+        "oof_bacc": 0.5810689408845872,
+        "oof_macro_f1": 0.5731476725891527
+      }
+    },
+    "M2_ref_fullval": {
+      "smooth_logb_cv": {
+        "oof_bacc": 0.7438255342301571,
+        "oof_macro_f1": 0.6235476838113124
+      },
+      "prior_logit_tau": {
+        "oof_bacc": 0.7386979080894862,
+        "oof_macro_f1": 0.566286623941192
+      },
+      "legacy_greedy_bdc": {
+        "oof_bacc": 0.7363304119176659,
+        "oof_macro_f1": 0.6198253819046433
+      },
+      "vector_scale_nll": {
+        "oof_bacc": 0.5844224155096703,
+        "oof_macro_f1": 0.5765887578464045
+      }
+    },
+    "MixStyle": {
+      "smooth_logb_cv": {
+        "oof_bacc": 0.7103934837927515,
+        "oof_macro_f1": 0.6020058851165507
+      },
+      "prior_logit_tau": {
+        "oof_bacc": 0.7154086174888389,
+        "oof_macro_f1": 0.607166163797606
+      },
+      "legacy_greedy_bdc": {
+        "oof_bacc": 0.699898373781161,
+        "oof_macro_f1": 0.5940512012525241
+      },
+      "vector_scale_nll": {
+        "oof_bacc": 0.5750508705916434,
+        "oof_macro_f1": 0.5516061185135355
+      }
+    }
+  },
+  "source_val_nested_cv_mean_oof_bacc": {
+    "smooth_logb_cv": 0.7264124186319593,
+    "prior_logit_tau": 0.7241317241562266,
+    "legacy_greedy_bdc": 0.7117797506043717,
+    "vector_scale_nll": 0.5859420169470186
+  },
+  "source_val_nested_cv_mean_oof_macro_f1": {
+    "smooth_logb_cv": 0.610675083649021,
+    "prior_logit_tau": 0.5764121989939137,
+    "legacy_greedy_bdc": 0.5984996191105834,
+    "vector_scale_nll": 0.5697484386616952
+  },
+  "primary_calibration_method": "smooth_logb_cv",
+  "calibration_selection_rule": "Highest mean out-of-fold balanced accuracy across source-val 5-fold lesion-grouped CV on the four pre-registered reference families (ref_single, M2_ref_subval, M2_ref_fullval, MixStyle); tie-break by mean OOF macro-F1.",
+  "frozen_family_specs": {
+    "M0_CE": {
+      "label": "M0: single model, cross-entropy (ResNet-34, base aug)",
+      "kind": "multi_seed_single",
+      "run_tags": [
+        "m0_s42",
+        "m0_s43",
+        "m0_s44"
+      ]
+    },
+    "M1_CB": {
+      "label": "M1: single model + CB loss (ResNet-34, base aug)",
+      "kind": "multi_seed_single",
+      "run_tags": [
+        "unbase_s42",
+        "unbase_s43",
+        "unbase_s44"
+      ]
+    },
+    "unanchored4_base": {
+      "label": "Unanchored 4-model ensemble (CB loss, base aug)",
+      "kind": "fixed_4model_ensemble",
+      "run_tags": [
+        "unbase_s42",
+        "unbase_s43",
+        "unbase_s44",
+        "unbase_s45"
+      ]
+    },
+    "M2_base": {
+      "label": "M2: four subdomain-anchored experts (base aug, 5 epochs)",
+      "kind": "multi_seed_ensemble",
+      "run_tags": [
+        "legacy_M2_s42",
+        "m2base_subval_s43",
+        "m2base_subval_s44"
+      ]
+    },
+    "subbal_base": {
+      "label": "Single model with uniform subdomain sampling + CB (base aug, seed 42)",
+      "kind": "multi_seed_single",
+      "run_tags": [
+        "subbal5_s42"
+      ]
+    },
+    "subbal_ref": {
+      "label": "Single model with uniform subdomain sampling + CB (RandAugment, 10 ep)",
+      "kind": "multi_seed_single",
+      "run_tags": [
+        "subbal10_s42",
+        "subbal10_s43",
+        "subbal10_s44"
+      ]
+    },
+    "ref_single": {
+      "label": "Single model + CB + RandAugment, 10 epochs (unanchored)",
+      "kind": "multi_seed_single",
+      "run_tags": [
+        "unref_s42",
+        "unref_s43",
+        "unref_s44"
+      ]
+    },
+    "unanchored4_ref": {
+      "label": "Unanchored 4-model ensemble (CB + RandAugment, 10 ep)",
+      "kind": "fixed_4model_ensemble",
+      "run_tags": [
+        "unref_s42",
+        "unref_s43",
+        "unref_s44",
+        "unref_s45"
+      ]
+    },
+    "M2_ref_subval": {
+      "label": "Anchored ensemble (RandAugment, 10 ep, per-subdomain ckpt sel.)",
+      "kind": "multi_seed_ensemble",
+      "run_tags": [
+        "legacy_ref_s42",
+        "legacy_ref_s43",
+        "legacy_ref_s44"
+      ]
+    },
+    "M2_ref_fullval": {
+      "label": "Anchored ensemble (RandAugment, 10 ep, full-val ckpt sel.)",
+      "kind": "multi_seed_ensemble",
+      "run_tags": [
+        "m2r_fullval_s42",
+        "m2r_fullval_s43",
+        "m2r_fullval_s44"
+      ]
+    },
+    "MixStyle": {
+      "label": "MixStyle single model (CB loss, RandAugment, 10 ep)",
+      "kind": "multi_seed_single",
+      "run_tags": [
+        "mix_s42",
+        "mix_s43",
+        "mix_s44"
+      ]
+    },
+    "GroupDRO": {
+      "label": "GroupDRO (subdomain groups, CB loss, RandAugment, 10 ep)",
+      "kind": "multi_seed_single",
+      "run_tags": [
+        "gdro_s42",
+        "gdro_s43",
+        "gdro_s44"
+      ]
+    },
+    "DANN": {
+      "label": "Domain-adversarial training (GRL across subdomains, CB loss)",
+      "kind": "multi_seed_single",
+      "run_tags": [
+        "dann_s42",
+        "dann_s43",
+        "dann_s44"
+      ]
+    },
+    "head_standard": {
+      "label": "Single model with standard (non-L2-norm) linear head",
+      "kind": "multi_seed_single",
+      "run_tags": [
+        "headstd_ref_s42",
+        "headstd_ref_s43",
+        "headstd_ref_s44"
+      ]
+    },
+    "head_temp": {
+      "label": "Single model with cosine head + learnable temperature",
+      "kind": "multi_seed_single",
+      "run_tags": [
+        "headtemp_ref_s42",
+        "headtemp_ref_s43",
+        "headtemp_ref_s44"
+      ]
+    }
+  },
+  "confirm_rule": "confirm_keep_ids and confirm_refined_groups from confirm_split_arrays.npz (11,233 images; never used in training, model selection or calibration).",
+  "software_patch_audit": [
+    {
+      "timestamp": "2026-12-26 22:42:51",
+      "file": "stage_c_confirm_eval.py",
+      "reason": "Software-only dictionary key mapping typo in per-seed loop (ps[sk] -> ps[key_map[sk]] where sk is evaluation-set key and inner dict keys are probability-array names). Stage C crashed on its very first metric call before computing any confirmatory-pool metric; confirm probabilities had already been computed once and cached unchanged. No model, training run, calibration formula, hyperparameter, lambda grid, CV fold, bootstrap resampling rule, or primary-method choice was altered.",
+      "sha256_before_fix": "78e0e72e1f3f8ff93f09651af91f733b8dba5af500b4343ad0bd636f827cb5c4",
+      "sha256_after_fix": "98a5fbb433448ad56239c2ff86214e6dc6c2efd864ce254838565b25bf893300",
+      "unified_diff": "--- stage_c_confirm_eval.py (frozen)\n+++ stage_c_confirm_eval.py (key-map bugfix)\n@@ -234,17 +234,17 @@\n         # per-seed metrics (for multi-seed mean±SD) under raw and primary_cal\n         per_seed_metrics = {m: {sk: [] for sk in eval_sets} for m in (\"raw\", primary_cal)}\n         for r in runs:\n-            # raw\n+            # raw (keys aligned via key_map: confirm -> confirm_p, test3092 -> test_p, ph2 -> ph2_p, d7 -> d7_p)\n             ps = {\"confirm_p\": all_confirm_p[r[\"tag\"]], \"test_p\": r[\"test_p\"], \"ph2_p\": r[\"ph2_p\"], \"d7_p\": r[\"d7_p\"]}\n             for sk in eval_sets:\n                 yk = eval_sets[sk][0]\n-                per_seed_metrics[\"raw\"][sk].append(full_metrics(yk, ps[sk]))\n+                per_seed_metrics[\"raw\"][sk].append(full_metrics(yk, ps[key_map[sk]]))\n             # primary cal fitted on this seed's own source val\n             par_s = fit_source_only(primary_cal, r[\"val_p\"], r[\"val_y\"], r[\"val_groups\"], pi_train)\n             ps_c = {k: apply_params(par_s, v) for k, v in ps.items()}\n             for sk in eval_sets:\n                 yk = eval_sets[sk][0]\n-                per_seed_metrics[primary_cal][sk].append(full_metrics(yk, ps_c[sk]))\n+                per_seed_metrics[primary_cal][sk].append(full_metrics(yk, ps_c[key_map[sk]]))\n \n         # fitted calibrators on family ensemble-mean source val probs\n         cal_params = {}"
+    },
+    {
+      "timestamp": "2026-12-26 22:45:09",
+      "file": "model_families_v3.py",
+      "reason": "Canonical source-validation row alignment by image_id before multi-seed averaging of val_p. Previously, legacy M2/M2_ref_subval probabilities were saved in subdomain-insertion concatenation order while new runs used frozen_splits order, so averaging M2_base (which mixes legacy seed 42 with new seeds 43/44) would have averaged predictions of different images; family_mean_arrays assertion caught this before any confirmatory metric was computed. All four Stage B reference families were internally homogeneous in row order, so the frozen primary calibration method (smooth_logb_cv, selected 20:19) is unchanged. Confirmed-probabilities cache from GPU forward passes is also unchanged.",
+      "sha256_at_freeze": "27584699a54c9f13ea5b60520879707ce3217ff7a439f46f8d54a1b77772fdf5",
+      "sha256_after_fix": "daedecd2248942032c8a14bc07878c33747ac1e5928ddb245e429b55d247c7a2"
+    },
+    {
+      "timestamp": "2026-12-26 23:17:50",
+      "file": "stats_bootstrap.py",
+      "reason": "Fixed shape assumption in _fast_metrics_from_pred where matrix size C=present.max()+1 crashed on PH2 (present={0,1}, but model predictions include classes 2..6) with ValueError after completing in-memory confirm and 3,092 bootstrap loops that had not yet been written to disk (no partial results were ever persisted, inspected or used). Replaced slow Python loop with exact i.i.d. cluster index sampling (rng.integers) aggregated by flat-offset np.bincount and BLAS matrix multiplication over precomputed per-cluster TP, predicted-count and true-count matrices; unit tests verified identical bacc and macro-F1 distributions against explicit per-cluster resampling loops and exact match to sklearn f1_score(labels=present). Sampling distribution, metric definitions, cluster definitions and all p/CI formulas are unchanged.",
+      "sha256_before_fix": "9e4be683427e6f660f1a7241cf58ad71ce15d6201b8385388eaa51b4426657c2",
+      "sha256_after_fix": "03bccc1dfc9af9a9f96e725e28c864f10f20e85f39021ce331755537938f9a36"
+    },
+    {
+      "timestamp": "2026-12-26 23:17:50",
+      "file": "stage_c_confirm_eval.py",
+      "reason": "Added incremental dump of boot_results and single_ci to _stage_c_bootstrap_partial.json immediately after bootstrap computation completes (pure persistence safeguard; no metric definition, method or parameter changed). Updated sha256 from the earlier per-seed key_map fix.",
+      "sha256_after_fix": "31fcdc76c62ec322dea0a8f735d56e716668a33c3283b318b40e0d4a42761db7"
+    },
+    {
+      "timestamp": "2026-12-26 23:31:18",
+      "file": "common.py and stage_c_confirm_eval.py",
+      "reason": "Defined per-class precision as 0.0 when a present ground-truth class receives zero predicted instances (zero_division=0, identical to sklearn precision_score(..., zero_division=0), macro_precision and per-class F1 already computed). Previously compute_metrics stored None for 0/0 precision, causing round(None) TypeError during CSV export after all calibrations, bootstrap tests and EDL fusion evaluations had already completed (intermediate bootstrap results were safely persisted). No model prediction, calibration parameter, or bootstrap draw is affected.",
+      "sha256_after_fix_common": "c4bc529741fc5f9ca038201b83446f330ed9d6eba1b2324df6f3922de8512b5e",
+      "sha256_after_fix_stage_c": "99df763da6c34df50f8ddef15437c31e498e21ea9fffd0caf553ab7f6757b117"
+    }
+  ]
+}

@@ -1,0 +1,3952 @@
+[
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Nel041",
+    "path": "derm7pt\\release_v0\\images\\NEL\\Nel041.jpg",
+    "label": "BCC",
+    "label_id": 2,
+    "group": "7",
+    "patient_id": null,
+    "raw_dx": "basal cell carcinoma"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Nel087",
+    "path": "derm7pt\\release_v0\\images\\NEL\\Nel087.jpg",
+    "label": "BCC",
+    "label_id": 2,
+    "group": "9",
+    "patient_id": null,
+    "raw_dx": "basal cell carcinoma"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Nel100",
+    "path": "derm7pt\\release_v0\\images\\NEL\\Nel100.jpg",
+    "label": "BCC",
+    "label_id": 2,
+    "group": "16",
+    "patient_id": null,
+    "raw_dx": "basal cell carcinoma"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Fdl070",
+    "path": "derm7pt\\release_v0\\images\\FDL\\Fdl070.jpg",
+    "label": "BCC",
+    "label_id": 2,
+    "group": "35",
+    "patient_id": null,
+    "raw_dx": "basal cell carcinoma"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Fhl052",
+    "path": "derm7pt\\release_v0\\images\\Fhl\\Fhl052.jpg",
+    "label": "BCC",
+    "label_id": 2,
+    "group": "42",
+    "patient_id": null,
+    "raw_dx": "basal cell carcinoma"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Nfl040",
+    "path": "derm7pt\\release_v0\\images\\NFL\\Nfl040.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "43",
+    "patient_id": null,
+    "raw_dx": "blue nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Ael442",
+    "path": "derm7pt\\release_v0\\images\\Ael\\Ael442.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "54",
+    "patient_id": null,
+    "raw_dx": "blue nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Ael446",
+    "path": "derm7pt\\release_v0\\images\\Ael\\Ael446.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "56",
+    "patient_id": null,
+    "raw_dx": "blue nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Fcl088",
+    "path": "derm7pt\\release_v0\\images\\FCL\\Fcl088.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "65",
+    "patient_id": null,
+    "raw_dx": "blue nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Ndl005",
+    "path": "derm7pt\\release_v0\\images\\NDL\\Ndl005.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "71",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Nbl076",
+    "path": "derm7pt\\release_v0\\images\\NBL\\Nbl076.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "72",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Ncl053",
+    "path": "derm7pt\\release_v0\\images\\NCL\\Ncl053.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "90",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Ndl022",
+    "path": "derm7pt\\release_v0\\images\\NDL\\Ndl022.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "104",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Nil002",
+    "path": "derm7pt\\release_v0\\images\\NIL\\Nil002.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "127",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Nil048",
+    "path": "derm7pt\\release_v0\\images\\NIL\\Nil048.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "139",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Nll020",
+    "path": "derm7pt\\release_v0\\images\\NLL\\Nll020.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "146",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "nll022",
+    "path": "derm7pt\\release_v0\\images\\NLL\\nll022.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "147",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Nml008",
+    "path": "derm7pt\\release_v0\\images\\NML\\Nml008.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "168",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Abl112",
+    "path": "derm7pt\\release_v0\\images\\A2l\\Abl112.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "178",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Aal088",
+    "path": "derm7pt\\release_v0\\images\\A1l\\Aal088.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "206",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Aal090",
+    "path": "derm7pt\\release_v0\\images\\A1l\\Aal090.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "207",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Aal094",
+    "path": "derm7pt\\release_v0\\images\\A1l\\Aal094.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "208",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Abl191",
+    "path": "derm7pt\\release_v0\\images\\A2l\\Abl191.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "216",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Acl283",
+    "path": "derm7pt\\release_v0\\images\\A3l\\Acl283.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "220",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Abl145",
+    "path": "derm7pt\\release_v0\\images\\A2l\\Abl145.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "231",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Acl259",
+    "path": "derm7pt\\release_v0\\images\\A3l\\Acl259.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "254",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Adl346",
+    "path": "derm7pt\\release_v0\\images\\Adl\\Adl346.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "264",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Ael517",
+    "path": "derm7pt\\release_v0\\images\\Ael\\Ael517.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "279",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Ael523",
+    "path": "derm7pt\\release_v0\\images\\Ael\\Ael523.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "280",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Ael525",
+    "path": "derm7pt\\release_v0\\images\\Ael\\Ael525.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "281",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "gzl62",
+    "path": "derm7pt\\release_v0\\images\\Gzl\\gzl62.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "285",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "gzl80",
+    "path": "derm7pt\\release_v0\\images\\Gzl\\gzl80.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "290",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "gzl86",
+    "path": "derm7pt\\release_v0\\images\\Gzl\\gzl86.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "292",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Gal016",
+    "path": "derm7pt\\release_v0\\images\\Gal\\Gal016.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "299",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Gal049",
+    "path": "derm7pt\\release_v0\\images\\Gal\\Gal049.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "303",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Gal152",
+    "path": "derm7pt\\release_v0\\images\\Gal\\Gal152.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "308",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Fbl004",
+    "path": "derm7pt\\release_v0\\images\\FBL\\Fbl004.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "322",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Fbl056",
+    "path": "derm7pt\\release_v0\\images\\FBL\\Fbl056.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "336",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Fbl064",
+    "path": "derm7pt\\release_v0\\images\\FBL\\Fbl064.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "338",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Fbl068",
+    "path": "derm7pt\\release_v0\\images\\FBL\\Fbl068.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "339",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Fbl072",
+    "path": "derm7pt\\release_v0\\images\\FBL\\Fbl072.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "340",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Fbl098",
+    "path": "derm7pt\\release_v0\\images\\FBL\\Fbl098.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "348",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Fll035",
+    "path": "derm7pt\\release_v0\\images\\Fll\\Fll035.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "349",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Fcl010",
+    "path": "derm7pt\\release_v0\\images\\FCL\\Fcl010.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "352",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Fll043",
+    "path": "derm7pt\\release_v0\\images\\Fll\\Fll043.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "364",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Fel052",
+    "path": "derm7pt\\release_v0\\images\\FEL\\Fel052.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "382",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Fdl030",
+    "path": "derm7pt\\release_v0\\images\\FDL\\Fdl030.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "409",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Fhl042",
+    "path": "derm7pt\\release_v0\\images\\Fhl\\Fhl042.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "443",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Fhl086",
+    "path": "derm7pt\\release_v0\\images\\Fhl\\Fhl086.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "454",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Fml020",
+    "path": "derm7pt\\release_v0\\images\\Fml\\Fml020.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "465",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Nfl034",
+    "path": "derm7pt\\release_v0\\images\\NFL\\Nfl034.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "471",
+    "patient_id": null,
+    "raw_dx": "combined nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Ncl027",
+    "path": "derm7pt\\release_v0\\images\\NCL\\Ncl027.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "483",
+    "patient_id": null,
+    "raw_dx": "congenital nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Nll040",
+    "path": "derm7pt\\release_v0\\images\\NLL\\Nll040.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "505",
+    "patient_id": null,
+    "raw_dx": "dermal nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Nll088",
+    "path": "derm7pt\\release_v0\\images\\NLL\\Nll088.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "511",
+    "patient_id": null,
+    "raw_dx": "dermal nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Ggl042",
+    "path": "derm7pt\\release_v0\\images\\Ggl\\Ggl042.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "528",
+    "patient_id": null,
+    "raw_dx": "dermal nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Acl233",
+    "path": "derm7pt\\release_v0\\images\\A3l\\Acl233.jpg",
+    "label": "DF",
+    "label_id": 5,
+    "group": "542",
+    "patient_id": null,
+    "raw_dx": "dermatofibroma"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Ggl048",
+    "path": "derm7pt\\release_v0\\images\\Ggl\\Ggl048.jpg",
+    "label": "DF",
+    "label_id": 5,
+    "group": "549",
+    "patient_id": null,
+    "raw_dx": "dermatofibroma"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Gal171",
+    "path": "derm7pt\\release_v0\\images\\Gal\\Gal171.jpg",
+    "label": "BKL",
+    "label_id": 4,
+    "group": "562",
+    "patient_id": null,
+    "raw_dx": "lentigo"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Ggl070",
+    "path": "derm7pt\\release_v0\\images\\Ggl\\Ggl070.jpg",
+    "label": "BKL",
+    "label_id": 4,
+    "group": "563",
+    "patient_id": null,
+    "raw_dx": "lentigo"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "newl026",
+    "path": "derm7pt\\release_v0\\images\\New\\newl026.jpg",
+    "label": "BKL",
+    "label_id": 4,
+    "group": "576",
+    "patient_id": null,
+    "raw_dx": "lentigo"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Nal090",
+    "path": "derm7pt\\release_v0\\images\\NAL\\Nal090.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "590",
+    "patient_id": null,
+    "raw_dx": "melanoma (in situ)"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Nal052",
+    "path": "derm7pt\\release_v0\\images\\NAL\\Nal052.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "591",
+    "patient_id": null,
+    "raw_dx": "melanoma (in situ)"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Nbl013",
+    "path": "derm7pt\\release_v0\\images\\NBL\\Nbl013.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "596",
+    "patient_id": null,
+    "raw_dx": "melanoma (in situ)"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Fbl028",
+    "path": "derm7pt\\release_v0\\images\\FBL\\Fbl028.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "619",
+    "patient_id": null,
+    "raw_dx": "melanoma (in situ)"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Fll122",
+    "path": "derm7pt\\release_v0\\images\\Fll\\Fll122.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "637",
+    "patient_id": null,
+    "raw_dx": "melanoma (in situ)"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Nal064",
+    "path": "derm7pt\\release_v0\\images\\NAL\\Nal064.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "649",
+    "patient_id": null,
+    "raw_dx": "melanoma (less than 0.76 mm)"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Nbl006",
+    "path": "derm7pt\\release_v0\\images\\NBL\\Nbl006.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "656",
+    "patient_id": null,
+    "raw_dx": "melanoma (less than 0.76 mm)"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Nbl017",
+    "path": "derm7pt\\release_v0\\images\\NBL\\Nbl017.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "657",
+    "patient_id": null,
+    "raw_dx": "melanoma (less than 0.76 mm)"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Adl305",
+    "path": "derm7pt\\release_v0\\images\\Adl\\Adl305.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "688",
+    "patient_id": null,
+    "raw_dx": "melanoma (less than 0.76 mm)"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Adl313",
+    "path": "derm7pt\\release_v0\\images\\Adl\\Adl313.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "689",
+    "patient_id": null,
+    "raw_dx": "melanoma (less than 0.76 mm)"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "FAL066",
+    "path": "derm7pt\\release_v0\\images\\FAL\\FAL066.JPG",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "702",
+    "patient_id": null,
+    "raw_dx": "melanoma (less than 0.76 mm)"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Fbl050",
+    "path": "derm7pt\\release_v0\\images\\FBL\\Fbl050.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "705",
+    "patient_id": null,
+    "raw_dx": "melanoma (less than 0.76 mm)"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Fbl082",
+    "path": "derm7pt\\release_v0\\images\\FBL\\Fbl082.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "708",
+    "patient_id": null,
+    "raw_dx": "melanoma (less than 0.76 mm)"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Gdl014",
+    "path": "derm7pt\\release_v0\\images\\Gdl\\Gdl014.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "721",
+    "patient_id": null,
+    "raw_dx": "melanoma (less than 0.76 mm)"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Fll116",
+    "path": "derm7pt\\release_v0\\images\\Fll\\Fll116.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "732",
+    "patient_id": null,
+    "raw_dx": "melanoma (less than 0.76 mm)"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Nal008",
+    "path": "derm7pt\\release_v0\\images\\NAL\\Nal008.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "744",
+    "patient_id": null,
+    "raw_dx": "melanoma (0.76 to 1.5 mm)"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "gzl26",
+    "path": "derm7pt\\release_v0\\images\\Gzl\\gzl26.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "766",
+    "patient_id": null,
+    "raw_dx": "melanoma (0.76 to 1.5 mm)"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Gcl058",
+    "path": "derm7pt\\release_v0\\images\\Gcl\\Gcl058.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "780",
+    "patient_id": null,
+    "raw_dx": "melanoma (0.76 to 1.5 mm)"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Ggl054",
+    "path": "derm7pt\\release_v0\\images\\Ggl\\Ggl054.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "786",
+    "patient_id": null,
+    "raw_dx": "melanoma (0.76 to 1.5 mm)"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Fll128",
+    "path": "derm7pt\\release_v0\\images\\Fll\\Fll128.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "791",
+    "patient_id": null,
+    "raw_dx": "melanoma (0.76 to 1.5 mm)"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Ael514",
+    "path": "derm7pt\\release_v0\\images\\Ael\\Ael514.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "812",
+    "patient_id": null,
+    "raw_dx": "melanoma (more than 1.5 mm)"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "gzl72",
+    "path": "derm7pt\\release_v0\\images\\Gzl\\gzl72.jpg",
+    "label": "OOD",
+    "label_id": -1,
+    "group": "831",
+    "patient_id": null,
+    "raw_dx": "melanosis"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Ffl026",
+    "path": "derm7pt\\release_v0\\images\\FFL\\Ffl026.jpg",
+    "label": "OOD",
+    "label_id": -1,
+    "group": "846",
+    "patient_id": null,
+    "raw_dx": "miscellaneous"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Ncl032",
+    "path": "derm7pt\\release_v0\\images\\NCL\\Ncl032.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "862",
+    "patient_id": null,
+    "raw_dx": "reed or spitz nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Ndl046",
+    "path": "derm7pt\\release_v0\\images\\NDL\\Ndl046.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "866",
+    "patient_id": null,
+    "raw_dx": "reed or spitz nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Ndl050",
+    "path": "derm7pt\\release_v0\\images\\NDL\\Ndl050.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "867",
+    "patient_id": null,
+    "raw_dx": "reed or spitz nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Ndl060",
+    "path": "derm7pt\\release_v0\\images\\NDL\\Ndl060.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "872",
+    "patient_id": null,
+    "raw_dx": "reed or spitz nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Nil029",
+    "path": "derm7pt\\release_v0\\images\\NIL\\Nil029.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "890",
+    "patient_id": null,
+    "raw_dx": "reed or spitz nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Ael421",
+    "path": "derm7pt\\release_v0\\images\\Ael\\Ael421.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "901",
+    "patient_id": null,
+    "raw_dx": "reed or spitz nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Acl295",
+    "path": "derm7pt\\release_v0\\images\\A3l\\Acl295.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "904",
+    "patient_id": null,
+    "raw_dx": "reed or spitz nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Fbl040",
+    "path": "derm7pt\\release_v0\\images\\FBL\\Fbl040.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "920",
+    "patient_id": null,
+    "raw_dx": "reed or spitz nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Ffl084",
+    "path": "derm7pt\\release_v0\\images\\FFL\\Ffl084.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "926",
+    "patient_id": null,
+    "raw_dx": "reed or spitz nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "newl039",
+    "path": "derm7pt\\release_v0\\images\\New\\newl039.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "936",
+    "patient_id": null,
+    "raw_dx": "reed or spitz nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Nfl008",
+    "path": "derm7pt\\release_v0\\images\\NFL\\Nfl008.jpg",
+    "label": "BKL",
+    "label_id": 4,
+    "group": "940",
+    "patient_id": null,
+    "raw_dx": "seborrheic keratosis"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Nfl014",
+    "path": "derm7pt\\release_v0\\images\\NFL\\Nfl014.jpg",
+    "label": "BKL",
+    "label_id": 4,
+    "group": "943",
+    "patient_id": null,
+    "raw_dx": "seborrheic keratosis"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Acl227",
+    "path": "derm7pt\\release_v0\\images\\A3l\\Acl227.jpg",
+    "label": "BKL",
+    "label_id": 4,
+    "group": "952",
+    "patient_id": null,
+    "raw_dx": "seborrheic keratosis"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Acl261",
+    "path": "derm7pt\\release_v0\\images\\A3l\\Acl261.jpg",
+    "label": "BKL",
+    "label_id": 4,
+    "group": "954",
+    "patient_id": null,
+    "raw_dx": "seborrheic keratosis"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Ael488",
+    "path": "derm7pt\\release_v0\\images\\Ael\\Ael488.jpg",
+    "label": "BKL",
+    "label_id": 4,
+    "group": "957",
+    "patient_id": null,
+    "raw_dx": "seborrheic keratosis"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "gzl18",
+    "path": "derm7pt\\release_v0\\images\\Gzl\\gzl18.jpg",
+    "label": "BKL",
+    "label_id": 4,
+    "group": "959",
+    "patient_id": null,
+    "raw_dx": "seborrheic keratosis"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Fdl032",
+    "path": "derm7pt\\release_v0\\images\\FDL\\Fdl032.jpg",
+    "label": "BKL",
+    "label_id": 4,
+    "group": "968",
+    "patient_id": null,
+    "raw_dx": "seborrheic keratosis"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "NEL055",
+    "path": "derm7pt\\release_v0\\images\\NEL\\NEL055.JPG",
+    "label": "VASC",
+    "label_id": 6,
+    "group": "983",
+    "patient_id": null,
+    "raw_dx": "vascular lesion"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Ael459",
+    "path": "derm7pt\\release_v0\\images\\Ael\\Ael459.jpg",
+    "label": "VASC",
+    "label_id": 6,
+    "group": "1000",
+    "patient_id": null,
+    "raw_dx": "vascular lesion"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Fil082",
+    "path": "derm7pt\\release_v0\\images\\Fil\\Fil082.jpg",
+    "label": "VASC",
+    "label_id": 6,
+    "group": "1009",
+    "patient_id": null,
+    "raw_dx": "vascular lesion"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Nel035",
+    "path": "derm7pt\\release_v0\\images\\NEL\\Nel035.jpg",
+    "label": "BCC",
+    "label_id": 2,
+    "group": "4",
+    "patient_id": null,
+    "raw_dx": "basal cell carcinoma"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Nel091",
+    "path": "derm7pt\\release_v0\\images\\NEL\\Nel091.jpg",
+    "label": "BCC",
+    "label_id": 2,
+    "group": "11",
+    "patient_id": null,
+    "raw_dx": "basal cell carcinoma"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Nml102",
+    "path": "derm7pt\\release_v0\\images\\NML\\Nml102.jpg",
+    "label": "BCC",
+    "label_id": 2,
+    "group": "21",
+    "patient_id": null,
+    "raw_dx": "basal cell carcinoma"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Adl379",
+    "path": "derm7pt\\release_v0\\images\\Adl\\Adl379.jpg",
+    "label": "BCC",
+    "label_id": 2,
+    "group": "24",
+    "patient_id": null,
+    "raw_dx": "basal cell carcinoma"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Ggl028",
+    "path": "derm7pt\\release_v0\\images\\Ggl\\Ggl028.jpg",
+    "label": "BCC",
+    "label_id": 2,
+    "group": "36",
+    "patient_id": null,
+    "raw_dx": "basal cell carcinoma"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Fgl088",
+    "path": "derm7pt\\release_v0\\images\\Fgl\\Fgl088.jpg",
+    "label": "BCC",
+    "label_id": 2,
+    "group": "39",
+    "patient_id": null,
+    "raw_dx": "basal cell carcinoma"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Fhl050",
+    "path": "derm7pt\\release_v0\\images\\Fhl\\Fhl050.jpg",
+    "label": "BCC",
+    "label_id": 2,
+    "group": "41",
+    "patient_id": null,
+    "raw_dx": "basal cell carcinoma"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Adl325",
+    "path": "derm7pt\\release_v0\\images\\Adl\\Adl325.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "53",
+    "patient_id": null,
+    "raw_dx": "blue nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "gzl42",
+    "path": "derm7pt\\release_v0\\images\\Gzl\\gzl42.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "62",
+    "patient_id": null,
+    "raw_dx": "blue nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Nbl086",
+    "path": "derm7pt\\release_v0\\images\\NBL\\Nbl086.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "74",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Ncl030",
+    "path": "derm7pt\\release_v0\\images\\NCL\\Ncl030.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "84",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Ncl048",
+    "path": "derm7pt\\release_v0\\images\\NCL\\Ncl048.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "87",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Ncl056",
+    "path": "derm7pt\\release_v0\\images\\NCL\\Ncl056.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "91",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Ncl083",
+    "path": "derm7pt\\release_v0\\images\\NCL\\Ncl083.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "97",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Ndl028",
+    "path": "derm7pt\\release_v0\\images\\NDL\\Ndl028.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "107",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Nil035",
+    "path": "derm7pt\\release_v0\\images\\NIL\\Nil035.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "135",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Nil043",
+    "path": "derm7pt\\release_v0\\images\\NIL\\Nil043.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "137",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Nll016",
+    "path": "derm7pt\\release_v0\\images\\NLL\\Nll016.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "144",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Nll042",
+    "path": "derm7pt\\release_v0\\images\\NLL\\Nll042.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "152",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Nll098",
+    "path": "derm7pt\\release_v0\\images\\NLL\\Nll098.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "162",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Nml034",
+    "path": "derm7pt\\release_v0\\images\\NML\\Nml034.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "172",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Nml085",
+    "path": "derm7pt\\release_v0\\images\\NML\\Nml085.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "173",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Abl116",
+    "path": "derm7pt\\release_v0\\images\\A2l\\Abl116.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "179",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Abl127",
+    "path": "derm7pt\\release_v0\\images\\A2l\\Abl127.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "183",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Aal044",
+    "path": "derm7pt\\release_v0\\images\\A1l\\Aal044.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "196",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Aal062",
+    "path": "derm7pt\\release_v0\\images\\A1l\\Aal062.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "201",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Ael448",
+    "path": "derm7pt\\release_v0\\images\\Ael\\Ael448.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "225",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Aal010",
+    "path": "derm7pt\\release_v0\\images\\A1l\\Aal010.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "228",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Abl177",
+    "path": "derm7pt\\release_v0\\images\\A2l\\Abl177.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "244",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Acl235",
+    "path": "derm7pt\\release_v0\\images\\A3l\\Acl235.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "251",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Acl241",
+    "path": "derm7pt\\release_v0\\images\\A3l\\Acl241.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "253",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Adl340",
+    "path": "derm7pt\\release_v0\\images\\Adl\\Adl340.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "263",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Adl371",
+    "path": "derm7pt\\release_v0\\images\\Adl\\Adl371.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "269",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Ael419",
+    "path": "derm7pt\\release_v0\\images\\Ael\\Ael419.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "271",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Ael433",
+    "path": "derm7pt\\release_v0\\images\\Ael\\Ael433.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "274",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Ael467",
+    "path": "derm7pt\\release_v0\\images\\Ael\\Ael467.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "276",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "gzl56",
+    "path": "derm7pt\\release_v0\\images\\Gzl\\gzl56.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "283",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "FAL044",
+    "path": "derm7pt\\release_v0\\images\\FAL\\FAL044.JPG",
+    "label": "NV",
+    "label_id": 1,
+    "group": "314",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Fal100",
+    "path": "derm7pt\\release_v0\\images\\FAL\\Fal100.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "320",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Fbl036",
+    "path": "derm7pt\\release_v0\\images\\FBL\\Fbl036.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "331",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Fbl080",
+    "path": "derm7pt\\release_v0\\images\\FBL\\Fbl080.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "343",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Fll037",
+    "path": "derm7pt\\release_v0\\images\\Fll\\Fll037.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "350",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Fcl050",
+    "path": "derm7pt\\release_v0\\images\\FCL\\Fcl050.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "366",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Fcl090",
+    "path": "derm7pt\\release_v0\\images\\FCL\\Fcl090.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "372",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Fel072",
+    "path": "derm7pt\\release_v0\\images\\FEL\\Fel072.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "386",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Fel096",
+    "path": "derm7pt\\release_v0\\images\\FEL\\Fel096.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "391",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Fdl002",
+    "path": "derm7pt\\release_v0\\images\\FDL\\Fdl002.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "405",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Fll083",
+    "path": "derm7pt\\release_v0\\images\\Fll\\Fll083.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "411",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Ggl024",
+    "path": "derm7pt\\release_v0\\images\\Ggl\\Ggl024.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "414",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Ggl052",
+    "path": "derm7pt\\release_v0\\images\\Ggl\\Ggl052.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "415",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Ggl078",
+    "path": "derm7pt\\release_v0\\images\\Ggl\\Ggl078.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "421",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Fhl092",
+    "path": "derm7pt\\release_v0\\images\\Fhl\\Fhl092.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "457",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Nll024",
+    "path": "derm7pt\\release_v0\\images\\NLL\\Nll024.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "469",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Ngl086",
+    "path": "derm7pt\\release_v0\\images\\NGL\\Ngl086.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "472",
+    "patient_id": null,
+    "raw_dx": "combined nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Gdl100",
+    "path": "derm7pt\\release_v0\\images\\Gdl\\Gdl100.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "481",
+    "patient_id": null,
+    "raw_dx": "combined nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Ggl008",
+    "path": "derm7pt\\release_v0\\images\\Ggl\\Ggl008.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "527",
+    "patient_id": null,
+    "raw_dx": "dermal nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Fll089",
+    "path": "derm7pt\\release_v0\\images\\Fll\\Fll089.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "532",
+    "patient_id": null,
+    "raw_dx": "dermal nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Aal024",
+    "path": "derm7pt\\release_v0\\images\\A1l\\Aal024.jpg",
+    "label": "DF",
+    "label_id": 5,
+    "group": "540",
+    "patient_id": null,
+    "raw_dx": "dermatofibroma"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Adl387bis",
+    "path": "derm7pt\\release_v0\\images\\Adl\\Adl387bis.jpg",
+    "label": "BKL",
+    "label_id": 4,
+    "group": "557",
+    "patient_id": null,
+    "raw_dx": "lentigo"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "newl008",
+    "path": "derm7pt\\release_v0\\images\\New\\newl008.jpg",
+    "label": "BKL",
+    "label_id": 4,
+    "group": "569",
+    "patient_id": null,
+    "raw_dx": "lentigo"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "newl024",
+    "path": "derm7pt\\release_v0\\images\\New\\newl024.jpg",
+    "label": "BKL",
+    "label_id": 4,
+    "group": "575",
+    "patient_id": null,
+    "raw_dx": "lentigo"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Nal073",
+    "path": "derm7pt\\release_v0\\images\\NAL\\Nal073.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "583",
+    "patient_id": null,
+    "raw_dx": "melanoma (in situ)"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Nal088",
+    "path": "derm7pt\\release_v0\\images\\NAL\\Nal088.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "589",
+    "patient_id": null,
+    "raw_dx": "melanoma (in situ)"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Nbl031",
+    "path": "derm7pt\\release_v0\\images\\NBL\\Nbl031.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "600",
+    "patient_id": null,
+    "raw_dx": "melanoma (in situ)"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Ngl062",
+    "path": "derm7pt\\release_v0\\images\\NGL\\Ngl062.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "604",
+    "patient_id": null,
+    "raw_dx": "melanoma (in situ)"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Adl301",
+    "path": "derm7pt\\release_v0\\images\\Adl\\Adl301.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "611",
+    "patient_id": null,
+    "raw_dx": "melanoma (in situ)"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "FBL026",
+    "path": "derm7pt\\release_v0\\images\\FBL\\FBL026.JPG",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "618",
+    "patient_id": null,
+    "raw_dx": "melanoma (in situ)"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Fcl022",
+    "path": "derm7pt\\release_v0\\images\\FCL\\Fcl022.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "620",
+    "patient_id": null,
+    "raw_dx": "melanoma (in situ)"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Ggl068",
+    "path": "derm7pt\\release_v0\\images\\Ggl\\Ggl068.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "631",
+    "patient_id": null,
+    "raw_dx": "melanoma (in situ)"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Fgl029",
+    "path": "derm7pt\\release_v0\\images\\Fgl\\Fgl029.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "634",
+    "patient_id": null,
+    "raw_dx": "melanoma (in situ)"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Fgl057",
+    "path": "derm7pt\\release_v0\\images\\Fgl\\Fgl057.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "635",
+    "patient_id": null,
+    "raw_dx": "melanoma (in situ)"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Nal035",
+    "path": "derm7pt\\release_v0\\images\\NAL\\Nal035.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "645",
+    "patient_id": null,
+    "raw_dx": "melanoma (less than 0.76 mm)"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Nbl034",
+    "path": "derm7pt\\release_v0\\images\\NBL\\Nbl034.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "661",
+    "patient_id": null,
+    "raw_dx": "melanoma (less than 0.76 mm)"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "nfl072",
+    "path": "derm7pt\\release_v0\\images\\NFL\\nfl072.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "664",
+    "patient_id": null,
+    "raw_dx": "melanoma (less than 0.76 mm)"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Nml022",
+    "path": "derm7pt\\release_v0\\images\\NML\\Nml022.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "685",
+    "patient_id": null,
+    "raw_dx": "melanoma (less than 0.76 mm)"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "gzl04",
+    "path": "derm7pt\\release_v0\\images\\Gzl\\gzl04.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "693",
+    "patient_id": null,
+    "raw_dx": "melanoma (less than 0.76 mm)"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Ffl094",
+    "path": "derm7pt\\release_v0\\images\\FFL\\Ffl094.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "716",
+    "patient_id": null,
+    "raw_dx": "melanoma (less than 0.76 mm)"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Fll071",
+    "path": "derm7pt\\release_v0\\images\\Fll\\Fll071.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "717",
+    "patient_id": null,
+    "raw_dx": "melanoma (less than 0.76 mm)"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Gcl094",
+    "path": "derm7pt\\release_v0\\images\\Gcl\\Gcl094.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "720",
+    "patient_id": null,
+    "raw_dx": "melanoma (less than 0.76 mm)"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Fll097",
+    "path": "derm7pt\\release_v0\\images\\Fll\\Fll097.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "726",
+    "patient_id": null,
+    "raw_dx": "melanoma (less than 0.76 mm)"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "newl014",
+    "path": "derm7pt\\release_v0\\images\\New\\newl014.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "736",
+    "patient_id": null,
+    "raw_dx": "melanoma (less than 0.76 mm)"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "newl047",
+    "path": "derm7pt\\release_v0\\images\\New\\newl047.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "739",
+    "patient_id": null,
+    "raw_dx": "melanoma (less than 0.76 mm)"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "newl051",
+    "path": "derm7pt\\release_v0\\images\\New\\newl051.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "741",
+    "patient_id": null,
+    "raw_dx": "melanoma (less than 0.76 mm)"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Nbl059",
+    "path": "derm7pt\\release_v0\\images\\NBL\\Nbl059.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "745",
+    "patient_id": null,
+    "raw_dx": "melanoma (0.76 to 1.5 mm)"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "nll014",
+    "path": "derm7pt\\release_v0\\images\\NLL\\nll014.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "759",
+    "patient_id": null,
+    "raw_dx": "melanoma (0.76 to 1.5 mm)"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Aal002",
+    "path": "derm7pt\\release_v0\\images\\A1l\\Aal002.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "762",
+    "patient_id": null,
+    "raw_dx": "melanoma (0.76 to 1.5 mm)"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Gdl012",
+    "path": "derm7pt\\release_v0\\images\\Gdl\\Gdl012.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "781",
+    "patient_id": null,
+    "raw_dx": "melanoma (0.76 to 1.5 mm)"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Nbl037",
+    "path": "derm7pt\\release_v0\\images\\NBL\\Nbl037.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "796",
+    "patient_id": null,
+    "raw_dx": "melanoma (more than 1.5 mm)"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Nbl054",
+    "path": "derm7pt\\release_v0\\images\\NBL\\Nbl054.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "801",
+    "patient_id": null,
+    "raw_dx": "melanoma (more than 1.5 mm)"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "newl041",
+    "path": "derm7pt\\release_v0\\images\\New\\newl041.jpg",
+    "label": "OOD",
+    "label_id": -1,
+    "group": "850",
+    "patient_id": null,
+    "raw_dx": "miscellaneous"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Ncl078",
+    "path": "derm7pt\\release_v0\\images\\NCL\\Ncl078.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "863",
+    "patient_id": null,
+    "raw_dx": "reed or spitz nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Ndl083",
+    "path": "derm7pt\\release_v0\\images\\NDL\\Ndl083.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "881",
+    "patient_id": null,
+    "raw_dx": "reed or spitz nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Ngl033",
+    "path": "derm7pt\\release_v0\\images\\NGL\\Ngl033.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "884",
+    "patient_id": null,
+    "raw_dx": "reed or spitz nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Ael465",
+    "path": "derm7pt\\release_v0\\images\\Ael\\Ael465.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "911",
+    "patient_id": null,
+    "raw_dx": "reed or spitz nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Gal222",
+    "path": "derm7pt\\release_v0\\images\\Gal\\Gal222.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "916",
+    "patient_id": null,
+    "raw_dx": "reed or spitz nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Nel021",
+    "path": "derm7pt\\release_v0\\images\\NEL\\Nel021.jpg",
+    "label": "BKL",
+    "label_id": 4,
+    "group": "937",
+    "patient_id": null,
+    "raw_dx": "seborrheic keratosis"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Nfl016",
+    "path": "derm7pt\\release_v0\\images\\NFL\\Nfl016.jpg",
+    "label": "BKL",
+    "label_id": 4,
+    "group": "944",
+    "patient_id": null,
+    "raw_dx": "seborrheic keratosis"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Fdl071",
+    "path": "derm7pt\\release_v0\\images\\FDL\\Fdl071.jpg",
+    "label": "BKL",
+    "label_id": 4,
+    "group": "970",
+    "patient_id": null,
+    "raw_dx": "seborrheic keratosis"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Nel061",
+    "path": "derm7pt\\release_v0\\images\\NEL\\Nel061.jpg",
+    "label": "VASC",
+    "label_id": 6,
+    "group": "986",
+    "patient_id": null,
+    "raw_dx": "vascular lesion"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Nel073",
+    "path": "derm7pt\\release_v0\\images\\NEL\\Nel073.jpg",
+    "label": "VASC",
+    "label_id": 6,
+    "group": "992",
+    "patient_id": null,
+    "raw_dx": "vascular lesion"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Nel075",
+    "path": "derm7pt\\release_v0\\images\\NEL\\Nel075.jpg",
+    "label": "VASC",
+    "label_id": 6,
+    "group": "993",
+    "patient_id": null,
+    "raw_dx": "vascular lesion"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Ggl014",
+    "path": "derm7pt\\release_v0\\images\\Ggl\\Ggl014.jpg",
+    "label": "VASC",
+    "label_id": 6,
+    "group": "1004",
+    "patient_id": null,
+    "raw_dx": "vascular lesion"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "gzl02",
+    "path": "derm7pt\\release_v0\\images\\Gzl\\gzl02.jpg",
+    "label": "BCC",
+    "label_id": 2,
+    "group": "29",
+    "patient_id": null,
+    "raw_dx": "basal cell carcinoma"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Ncl044",
+    "path": "derm7pt\\release_v0\\images\\NCL\\Ncl044.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "86",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Ncl063",
+    "path": "derm7pt\\release_v0\\images\\NCL\\Ncl063.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "92",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Ncl085",
+    "path": "derm7pt\\release_v0\\images\\NCL\\Ncl085.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "98",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Ndl021",
+    "path": "derm7pt\\release_v0\\images\\NDL\\Ndl021.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "103",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Ndl039",
+    "path": "derm7pt\\release_v0\\images\\NDL\\Ndl039.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "112",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Ngl043",
+    "path": "derm7pt\\release_v0\\images\\NGL\\Ngl043.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "117",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Nil008",
+    "path": "derm7pt\\release_v0\\images\\NIL\\Nil008.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "129",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Nll018",
+    "path": "derm7pt\\release_v0\\images\\NLL\\Nll018.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "145",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "nll026",
+    "path": "derm7pt\\release_v0\\images\\NLL\\nll026.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "148",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Nll076",
+    "path": "derm7pt\\release_v0\\images\\NLL\\Nll076.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "159",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Nml014",
+    "path": "derm7pt\\release_v0\\images\\NML\\Nml014.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "169",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Abl123",
+    "path": "derm7pt\\release_v0\\images\\A2l\\Abl123.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "182",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Acl253",
+    "path": "derm7pt\\release_v0\\images\\A3l\\Acl253.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "191",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Abl137",
+    "path": "derm7pt\\release_v0\\images\\A2l\\Abl137.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "213",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Abl165",
+    "path": "derm7pt\\release_v0\\images\\A2l\\Abl165.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "239",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Abl171",
+    "path": "derm7pt\\release_v0\\images\\A2l\\Abl171.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "242",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Abl175",
+    "path": "derm7pt\\release_v0\\images\\A2l\\Abl175.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "243",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Acl221",
+    "path": "derm7pt\\release_v0\\images\\A3l\\Acl221.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "250",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Aal008",
+    "path": "derm7pt\\release_v0\\images\\A1l\\Aal008.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "282",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Gal232",
+    "path": "derm7pt\\release_v0\\images\\Gal\\Gal232.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "297",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Fal024",
+    "path": "derm7pt\\release_v0\\images\\FAL\\Fal024.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "310",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Fbl002",
+    "path": "derm7pt\\release_v0\\images\\FBL\\Fbl002.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "321",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Fll021",
+    "path": "derm7pt\\release_v0\\images\\Fll\\Fll021.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "327",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Fbl090",
+    "path": "derm7pt\\release_v0\\images\\FBL\\Fbl090.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "345",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Fcl028",
+    "path": "derm7pt\\release_v0\\images\\FCL\\Fcl028.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "358",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Fcl030",
+    "path": "derm7pt\\release_v0\\images\\FCL\\Fcl030.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "359",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Fdl028",
+    "path": "derm7pt\\release_v0\\images\\FDL\\Fdl028.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "408",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Ggl062",
+    "path": "derm7pt\\release_v0\\images\\Ggl\\Ggl062.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "417",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Fgl010",
+    "path": "derm7pt\\release_v0\\images\\Fgl\\Fgl010.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "425",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Fgl051",
+    "path": "derm7pt\\release_v0\\images\\Fgl\\Fgl051.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "433",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Fgl068",
+    "path": "derm7pt\\release_v0\\images\\Fgl\\Fgl068.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "435",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Fhl032",
+    "path": "derm7pt\\release_v0\\images\\Fhl\\Fhl032.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "439",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Fhl098",
+    "path": "derm7pt\\release_v0\\images\\Fhl\\Fhl098.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "460",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Gal218",
+    "path": "derm7pt\\release_v0\\images\\Gal\\Gal218.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "478",
+    "patient_id": null,
+    "raw_dx": "combined nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Adl377",
+    "path": "derm7pt\\release_v0\\images\\Adl\\Adl377.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "491",
+    "patient_id": null,
+    "raw_dx": "congenital nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Acl203",
+    "path": "derm7pt\\release_v0\\images\\A3l\\Acl203.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "517",
+    "patient_id": null,
+    "raw_dx": "dermal nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Aal018",
+    "path": "derm7pt\\release_v0\\images\\A1l\\Aal018.jpg",
+    "label": "DF",
+    "label_id": 5,
+    "group": "535",
+    "patient_id": null,
+    "raw_dx": "dermatofibroma"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Gal169",
+    "path": "derm7pt\\release_v0\\images\\Gal\\Gal169.jpg",
+    "label": "BKL",
+    "label_id": 4,
+    "group": "561",
+    "patient_id": null,
+    "raw_dx": "lentigo"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Fml026",
+    "path": "derm7pt\\release_v0\\images\\Fml\\Fml026.jpg",
+    "label": "BKL",
+    "label_id": 4,
+    "group": "567",
+    "patient_id": null,
+    "raw_dx": "lentigo"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "newl020",
+    "path": "derm7pt\\release_v0\\images\\New\\newl020.jpg",
+    "label": "BKL",
+    "label_id": 4,
+    "group": "573",
+    "patient_id": null,
+    "raw_dx": "lentigo"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "newl022",
+    "path": "derm7pt\\release_v0\\images\\New\\newl022.jpg",
+    "label": "BKL",
+    "label_id": 4,
+    "group": "574",
+    "patient_id": null,
+    "raw_dx": "lentigo"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Nal022",
+    "path": "derm7pt\\release_v0\\images\\NAL\\Nal022.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "578",
+    "patient_id": null,
+    "raw_dx": "melanoma (in situ)"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Nal037",
+    "path": "derm7pt\\release_v0\\images\\NAL\\Nal037.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "579",
+    "patient_id": null,
+    "raw_dx": "melanoma (in situ)"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Nal080",
+    "path": "derm7pt\\release_v0\\images\\NAL\\Nal080.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "586",
+    "patient_id": null,
+    "raw_dx": "melanoma (in situ)"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Nbl001",
+    "path": "derm7pt\\release_v0\\images\\NBL\\Nbl001.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "593",
+    "patient_id": null,
+    "raw_dx": "melanoma (in situ)"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Nbl025",
+    "path": "derm7pt\\release_v0\\images\\NBL\\Nbl025.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "599",
+    "patient_id": null,
+    "raw_dx": "melanoma (in situ)"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Nil080",
+    "path": "derm7pt\\release_v0\\images\\NIL\\Nil080.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "609",
+    "patient_id": null,
+    "raw_dx": "melanoma (in situ)"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Gdl037",
+    "path": "derm7pt\\release_v0\\images\\Gdl\\Gdl037.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "629",
+    "patient_id": null,
+    "raw_dx": "melanoma (in situ)"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Fgl018",
+    "path": "derm7pt\\release_v0\\images\\Fgl\\Fgl018.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "633",
+    "patient_id": null,
+    "raw_dx": "melanoma (in situ)"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "nal095",
+    "path": "derm7pt\\release_v0\\images\\NAL\\nal095.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "653",
+    "patient_id": null,
+    "raw_dx": "melanoma (less than 0.76 mm)"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Ngl064",
+    "path": "derm7pt\\release_v0\\images\\NGL\\Ngl064.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "673",
+    "patient_id": null,
+    "raw_dx": "melanoma (less than 0.76 mm)"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Nil076",
+    "path": "derm7pt\\release_v0\\images\\NIL\\Nil076.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "677",
+    "patient_id": null,
+    "raw_dx": "melanoma (less than 0.76 mm)"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Gal257",
+    "path": "derm7pt\\release_v0\\images\\Gal\\Gal257.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "700",
+    "patient_id": null,
+    "raw_dx": "melanoma (less than 0.76 mm)"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Fcl060",
+    "path": "derm7pt\\release_v0\\images\\FCL\\Fcl060.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "710",
+    "patient_id": null,
+    "raw_dx": "melanoma (less than 0.76 mm)"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Fll045",
+    "path": "derm7pt\\release_v0\\images\\Fll\\Fll045.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "711",
+    "patient_id": null,
+    "raw_dx": "melanoma (less than 0.76 mm)"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Gdl021",
+    "path": "derm7pt\\release_v0\\images\\Gdl\\Gdl021.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "722",
+    "patient_id": null,
+    "raw_dx": "melanoma (less than 0.76 mm)"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Ggl050",
+    "path": "derm7pt\\release_v0\\images\\Ggl\\Ggl050.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "724",
+    "patient_id": null,
+    "raw_dx": "melanoma (less than 0.76 mm)"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Fgl083",
+    "path": "derm7pt\\release_v0\\images\\Fgl\\Fgl083.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "728",
+    "patient_id": null,
+    "raw_dx": "melanoma (less than 0.76 mm)"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Fll132",
+    "path": "derm7pt\\release_v0\\images\\Fll\\Fll132.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "735",
+    "patient_id": null,
+    "raw_dx": "melanoma (less than 0.76 mm)"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Nml073",
+    "path": "derm7pt\\release_v0\\images\\NML\\Nml073.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "761",
+    "patient_id": null,
+    "raw_dx": "melanoma (0.76 to 1.5 mm)"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "FFL068",
+    "path": "derm7pt\\release_v0\\images\\FFL\\FFL068.JPG",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "777",
+    "patient_id": null,
+    "raw_dx": "melanoma (0.76 to 1.5 mm)"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Gdl023",
+    "path": "derm7pt\\release_v0\\images\\Gdl\\Gdl023.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "782",
+    "patient_id": null,
+    "raw_dx": "melanoma (0.76 to 1.5 mm)"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Fll130",
+    "path": "derm7pt\\release_v0\\images\\Fll\\Fll130.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "792",
+    "patient_id": null,
+    "raw_dx": "melanoma (0.76 to 1.5 mm)"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Nbl048",
+    "path": "derm7pt\\release_v0\\images\\NBL\\Nbl048.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "799",
+    "patient_id": null,
+    "raw_dx": "melanoma (more than 1.5 mm)"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Nml081",
+    "path": "derm7pt\\release_v0\\images\\NML\\Nml081.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "810",
+    "patient_id": null,
+    "raw_dx": "melanoma (more than 1.5 mm)"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Ael498",
+    "path": "derm7pt\\release_v0\\images\\Ael\\Ael498.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "811",
+    "patient_id": null,
+    "raw_dx": "melanoma (more than 1.5 mm)"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "gzl64",
+    "path": "derm7pt\\release_v0\\images\\Gzl\\gzl64.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "813",
+    "patient_id": null,
+    "raw_dx": "melanoma (more than 1.5 mm)"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "FDL052",
+    "path": "derm7pt\\release_v0\\images\\FDL\\FDL052.JPG",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "817",
+    "patient_id": null,
+    "raw_dx": "melanoma (more than 1.5 mm)"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Fgl044",
+    "path": "derm7pt\\release_v0\\images\\Fgl\\Fgl044.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "820",
+    "patient_id": null,
+    "raw_dx": "melanoma (more than 1.5 mm)"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Fil008",
+    "path": "derm7pt\\release_v0\\images\\Fil\\Fil008.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "821",
+    "patient_id": null,
+    "raw_dx": "melanoma (more than 1.5 mm)"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Fhl002",
+    "path": "derm7pt\\release_v0\\images\\Fhl\\Fhl002.jpg",
+    "label": "OOD",
+    "label_id": -1,
+    "group": "834",
+    "patient_id": null,
+    "raw_dx": "melanosis"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Fhl010",
+    "path": "derm7pt\\release_v0\\images\\Fhl\\Fhl010.jpg",
+    "label": "OOD",
+    "label_id": -1,
+    "group": "838",
+    "patient_id": null,
+    "raw_dx": "melanosis"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Nml004",
+    "path": "derm7pt\\release_v0\\images\\NML\\Nml004.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "854",
+    "patient_id": null,
+    "raw_dx": "recurrent nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Ndl052",
+    "path": "derm7pt\\release_v0\\images\\NDL\\Ndl052.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "868",
+    "patient_id": null,
+    "raw_dx": "reed or spitz nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "NDL063",
+    "path": "derm7pt\\release_v0\\images\\NDL\\NDL063.JPG",
+    "label": "NV",
+    "label_id": 1,
+    "group": "874",
+    "patient_id": null,
+    "raw_dx": "reed or spitz nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Nil004",
+    "path": "derm7pt\\release_v0\\images\\NIL\\Nil004.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "888",
+    "patient_id": null,
+    "raw_dx": "reed or spitz nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Nil023",
+    "path": "derm7pt\\release_v0\\images\\NIL\\Nil023.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "889",
+    "patient_id": null,
+    "raw_dx": "reed or spitz nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Nml049",
+    "path": "derm7pt\\release_v0\\images\\NML\\Nml049.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "897",
+    "patient_id": null,
+    "raw_dx": "reed or spitz nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Ael401",
+    "path": "derm7pt\\release_v0\\images\\Ael\\Ael401.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "908",
+    "patient_id": null,
+    "raw_dx": "reed or spitz nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Ael405",
+    "path": "derm7pt\\release_v0\\images\\Ael\\Ael405.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "909",
+    "patient_id": null,
+    "raw_dx": "reed or spitz nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Fbl018",
+    "path": "derm7pt\\release_v0\\images\\FBL\\Fbl018.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "919",
+    "patient_id": null,
+    "raw_dx": "reed or spitz nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Fel038",
+    "path": "derm7pt\\release_v0\\images\\FEL\\Fel038.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "922",
+    "patient_id": null,
+    "raw_dx": "reed or spitz nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Fel080",
+    "path": "derm7pt\\release_v0\\images\\FEL\\Fel080.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "924",
+    "patient_id": null,
+    "raw_dx": "reed or spitz nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Nel023",
+    "path": "derm7pt\\release_v0\\images\\NEL\\Nel023.jpg",
+    "label": "BKL",
+    "label_id": 4,
+    "group": "938",
+    "patient_id": null,
+    "raw_dx": "seborrheic keratosis"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Acl229",
+    "path": "derm7pt\\release_v0\\images\\A3l\\Acl229.jpg",
+    "label": "BKL",
+    "label_id": 4,
+    "group": "953",
+    "patient_id": null,
+    "raw_dx": "seborrheic keratosis"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Ael427",
+    "path": "derm7pt\\release_v0\\images\\Ael\\Ael427.jpg",
+    "label": "BKL",
+    "label_id": 4,
+    "group": "956",
+    "patient_id": null,
+    "raw_dx": "seborrheic keratosis"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "gzl30",
+    "path": "derm7pt\\release_v0\\images\\Gzl\\gzl30.jpg",
+    "label": "BKL",
+    "label_id": 4,
+    "group": "960",
+    "patient_id": null,
+    "raw_dx": "seborrheic keratosis"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Fal048",
+    "path": "derm7pt\\release_v0\\images\\FAL\\Fal048.jpg",
+    "label": "BKL",
+    "label_id": 4,
+    "group": "965",
+    "patient_id": null,
+    "raw_dx": "seborrheic keratosis"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Fdl074",
+    "path": "derm7pt\\release_v0\\images\\FDL\\Fdl074.jpg",
+    "label": "BKL",
+    "label_id": 4,
+    "group": "971",
+    "patient_id": null,
+    "raw_dx": "seborrheic keratosis"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Ggl046",
+    "path": "derm7pt\\release_v0\\images\\Ggl\\Ggl046.jpg",
+    "label": "BKL",
+    "label_id": 4,
+    "group": "975",
+    "patient_id": null,
+    "raw_dx": "seborrheic keratosis"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Nel081",
+    "path": "derm7pt\\release_v0\\images\\NEL\\Nel081.jpg",
+    "label": "VASC",
+    "label_id": 6,
+    "group": "995",
+    "patient_id": null,
+    "raw_dx": "vascular lesion"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Nml108",
+    "path": "derm7pt\\release_v0\\images\\NML\\Nml108.jpg",
+    "label": "VASC",
+    "label_id": 6,
+    "group": "998",
+    "patient_id": null,
+    "raw_dx": "vascular lesion"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "gzl74",
+    "path": "derm7pt\\release_v0\\images\\Gzl\\gzl74.jpg",
+    "label": "VASC",
+    "label_id": 6,
+    "group": "1002",
+    "patient_id": null,
+    "raw_dx": "vascular lesion"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Fhl058",
+    "path": "derm7pt\\release_v0\\images\\Fhl\\Fhl058.jpg",
+    "label": "VASC",
+    "label_id": 6,
+    "group": "1007",
+    "patient_id": null,
+    "raw_dx": "vascular lesion"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "newl016",
+    "path": "derm7pt\\release_v0\\images\\New\\newl016.jpg",
+    "label": "VASC",
+    "label_id": 6,
+    "group": "1010",
+    "patient_id": null,
+    "raw_dx": "vascular lesion"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Nel098",
+    "path": "derm7pt\\release_v0\\images\\NEL\\Nel098.jpg",
+    "label": "BCC",
+    "label_id": 2,
+    "group": "15",
+    "patient_id": null,
+    "raw_dx": "basal cell carcinoma"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Gal098",
+    "path": "derm7pt\\release_v0\\images\\Gal\\Gal098.jpg",
+    "label": "BCC",
+    "label_id": 2,
+    "group": "32",
+    "patient_id": null,
+    "raw_dx": "basal cell carcinoma"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Fal096",
+    "path": "derm7pt\\release_v0\\images\\FAL\\Fal096.jpg",
+    "label": "BCC",
+    "label_id": 2,
+    "group": "33",
+    "patient_id": null,
+    "raw_dx": "basal cell carcinoma"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Nfl048",
+    "path": "derm7pt\\release_v0\\images\\NFL\\Nfl048.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "45",
+    "patient_id": null,
+    "raw_dx": "blue nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Ael444",
+    "path": "derm7pt\\release_v0\\images\\Ael\\Ael444.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "55",
+    "patient_id": null,
+    "raw_dx": "blue nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Ael510",
+    "path": "derm7pt\\release_v0\\images\\Ael\\Ael510.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "58",
+    "patient_id": null,
+    "raw_dx": "blue nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "gzl24",
+    "path": "derm7pt\\release_v0\\images\\Gzl\\gzl24.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "60",
+    "patient_id": null,
+    "raw_dx": "blue nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Ggl004",
+    "path": "derm7pt\\release_v0\\images\\Ggl\\Ggl004.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "67",
+    "patient_id": null,
+    "raw_dx": "blue nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Ncl008",
+    "path": "derm7pt\\release_v0\\images\\NCL\\Ncl008.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "79",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Ndl012",
+    "path": "derm7pt\\release_v0\\images\\NDL\\Ndl012.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "100",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Ndl033",
+    "path": "derm7pt\\release_v0\\images\\NDL\\Ndl033.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "109",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Ndl040",
+    "path": "derm7pt\\release_v0\\images\\NDL\\Ndl040.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "113",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Nfl032",
+    "path": "derm7pt\\release_v0\\images\\NFL\\Nfl032.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "114",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Ngl023",
+    "path": "derm7pt\\release_v0\\images\\NGL\\Ngl023.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "116",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Ngl076",
+    "path": "derm7pt\\release_v0\\images\\NGL\\Ngl076.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "121",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Nhl015",
+    "path": "derm7pt\\release_v0\\images\\NHL\\Nhl015.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "126",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Nil037",
+    "path": "derm7pt\\release_v0\\images\\NIL\\Nil037.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "136",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "nll032",
+    "path": "derm7pt\\release_v0\\images\\NLL\\nll032.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "150",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Nll094",
+    "path": "derm7pt\\release_v0\\images\\NLL\\Nll094.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "161",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Abl118",
+    "path": "derm7pt\\release_v0\\images\\A2l\\Abl118.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "180",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Aal046",
+    "path": "derm7pt\\release_v0\\images\\A1l\\Aal046.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "197",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Aal056",
+    "path": "derm7pt\\release_v0\\images\\A1l\\Aal056.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "200",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Aal064",
+    "path": "derm7pt\\release_v0\\images\\A1l\\Aal064.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "202",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Acl223",
+    "path": "derm7pt\\release_v0\\images\\A3l\\Acl223.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "218",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Adl362",
+    "path": "derm7pt\\release_v0\\images\\Adl\\Adl362.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "227",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Abl151",
+    "path": "derm7pt\\release_v0\\images\\A2l\\Abl151.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "232",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Acl217",
+    "path": "derm7pt\\release_v0\\images\\A3l\\Acl217.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "249",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Ael413",
+    "path": "derm7pt\\release_v0\\images\\Ael\\Ael413.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "270",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Ael425",
+    "path": "derm7pt\\release_v0\\images\\Ael\\Ael425.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "272",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "FAL038",
+    "path": "derm7pt\\release_v0\\images\\FAL\\FAL038.JPG",
+    "label": "NV",
+    "label_id": 1,
+    "group": "312",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Fbl022",
+    "path": "derm7pt\\release_v0\\images\\FBL\\Fbl022.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "328",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Fbl074",
+    "path": "derm7pt\\release_v0\\images\\FBL\\Fbl074.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "341",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Fcl032",
+    "path": "derm7pt\\release_v0\\images\\FCL\\Fcl032.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "360",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Fcl036",
+    "path": "derm7pt\\release_v0\\images\\FCL\\Fcl036.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "362",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "FCL066",
+    "path": "derm7pt\\release_v0\\images\\FCL\\FCL066.JPG",
+    "label": "NV",
+    "label_id": 1,
+    "group": "368",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Fcl080",
+    "path": "derm7pt\\release_v0\\images\\FCL\\Fcl080.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "371",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Ffl010",
+    "path": "derm7pt\\release_v0\\images\\FFL\\Ffl010.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "397",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "FFL032",
+    "path": "derm7pt\\release_v0\\images\\FFL\\FFL032.JPG",
+    "label": "NV",
+    "label_id": 1,
+    "group": "400",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Ffl066",
+    "path": "derm7pt\\release_v0\\images\\FFL\\Ffl066.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "401",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Ffl082",
+    "path": "derm7pt\\release_v0\\images\\FFL\\Ffl082.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "403",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Ggl034",
+    "path": "derm7pt\\release_v0\\images\\Ggl\\Ggl034.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "418",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Fll087",
+    "path": "derm7pt\\release_v0\\images\\Fll\\Fll087.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "428",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Fhl064",
+    "path": "derm7pt\\release_v0\\images\\Fhl\\Fhl064.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "444",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Fhl066",
+    "path": "derm7pt\\release_v0\\images\\Fhl\\Fhl066.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "445",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Fhl080",
+    "path": "derm7pt\\release_v0\\images\\Fhl\\Fhl080.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "451",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Fll142",
+    "path": "derm7pt\\release_v0\\images\\Fll\\Fll142.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "462",
+    "patient_id": null,
+    "raw_dx": "clark nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Fdl062",
+    "path": "derm7pt\\release_v0\\images\\FDL\\Fdl062.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "480",
+    "patient_id": null,
+    "raw_dx": "combined nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Nel008",
+    "path": "derm7pt\\release_v0\\images\\NEL\\Nel008.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "486",
+    "patient_id": null,
+    "raw_dx": "congenital nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Ael475",
+    "path": "derm7pt\\release_v0\\images\\Ael\\Ael475.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "492",
+    "patient_id": null,
+    "raw_dx": "congenital nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Gal033",
+    "path": "derm7pt\\release_v0\\images\\Gal\\Gal033.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "524",
+    "patient_id": null,
+    "raw_dx": "dermal nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Fbl030",
+    "path": "derm7pt\\release_v0\\images\\FBL\\Fbl030.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "525",
+    "patient_id": null,
+    "raw_dx": "dermal nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Aal020",
+    "path": "derm7pt\\release_v0\\images\\A1l\\Aal020.jpg",
+    "label": "DF",
+    "label_id": 5,
+    "group": "536",
+    "patient_id": null,
+    "raw_dx": "dermatofibroma"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Abl197",
+    "path": "derm7pt\\release_v0\\images\\A2l\\Abl197.jpg",
+    "label": "DF",
+    "label_id": 5,
+    "group": "537",
+    "patient_id": null,
+    "raw_dx": "dermatofibroma"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Ael527",
+    "path": "derm7pt\\release_v0\\images\\Ael\\Ael527.jpg",
+    "label": "DF",
+    "label_id": 5,
+    "group": "547",
+    "patient_id": null,
+    "raw_dx": "dermatofibroma"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "gzl48",
+    "path": "derm7pt\\release_v0\\images\\Gzl\\gzl48.jpg",
+    "label": "BKL",
+    "label_id": 4,
+    "group": "560",
+    "patient_id": null,
+    "raw_dx": "lentigo"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "newl010",
+    "path": "derm7pt\\release_v0\\images\\New\\newl010.jpg",
+    "label": "BKL",
+    "label_id": 4,
+    "group": "570",
+    "patient_id": null,
+    "raw_dx": "lentigo"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Nal047",
+    "path": "derm7pt\\release_v0\\images\\NAL\\Nal047.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "581",
+    "patient_id": null,
+    "raw_dx": "melanoma (in situ)"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Nal066",
+    "path": "derm7pt\\release_v0\\images\\NAL\\Nal066.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "582",
+    "patient_id": null,
+    "raw_dx": "melanoma (in situ)"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "newl053",
+    "path": "derm7pt\\release_v0\\images\\New\\newl053.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "640",
+    "patient_id": null,
+    "raw_dx": "melanoma (in situ)"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Nal005",
+    "path": "derm7pt\\release_v0\\images\\NAL\\Nal005.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "641",
+    "patient_id": null,
+    "raw_dx": "melanoma (less than 0.76 mm)"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Nal070",
+    "path": "derm7pt\\release_v0\\images\\NAL\\Nal070.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "650",
+    "patient_id": null,
+    "raw_dx": "melanoma (less than 0.76 mm)"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Ngl055",
+    "path": "derm7pt\\release_v0\\images\\NGL\\Ngl055.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "672",
+    "patient_id": null,
+    "raw_dx": "melanoma (less than 0.76 mm)"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Nll002",
+    "path": "derm7pt\\release_v0\\images\\NLL\\Nll002.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "683",
+    "patient_id": null,
+    "raw_dx": "melanoma (less than 0.76 mm)"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "gzl50",
+    "path": "derm7pt\\release_v0\\images\\Gzl\\gzl50.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "696",
+    "patient_id": null,
+    "raw_dx": "melanoma (less than 0.76 mm)"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Fgl082",
+    "path": "derm7pt\\release_v0\\images\\Fgl\\Fgl082.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "727",
+    "patient_id": null,
+    "raw_dx": "melanoma (less than 0.76 mm)"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Fll108",
+    "path": "derm7pt\\release_v0\\images\\Fll\\Fll108.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "730",
+    "patient_id": null,
+    "raw_dx": "melanoma (less than 0.76 mm)"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Fll118",
+    "path": "derm7pt\\release_v0\\images\\Fll\\Fll118.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "733",
+    "patient_id": null,
+    "raw_dx": "melanoma (less than 0.76 mm)"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Nbl063",
+    "path": "derm7pt\\release_v0\\images\\NBL\\Nbl063.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "747",
+    "patient_id": null,
+    "raw_dx": "melanoma (0.76 to 1.5 mm)"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Ngl066",
+    "path": "derm7pt\\release_v0\\images\\NGL\\Ngl066.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "752",
+    "patient_id": null,
+    "raw_dx": "melanoma (0.76 to 1.5 mm)"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Nml024",
+    "path": "derm7pt\\release_v0\\images\\NML\\Nml024.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "760",
+    "patient_id": null,
+    "raw_dx": "melanoma (0.76 to 1.5 mm)"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Fgl006",
+    "path": "derm7pt\\release_v0\\images\\Fgl\\Fgl006.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "787",
+    "patient_id": null,
+    "raw_dx": "melanoma (0.76 to 1.5 mm)"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Fll136",
+    "path": "derm7pt\\release_v0\\images\\Fll\\Fll136.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "793",
+    "patient_id": null,
+    "raw_dx": "melanoma (0.76 to 1.5 mm)"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Nbl040",
+    "path": "derm7pt\\release_v0\\images\\NBL\\Nbl040.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "797",
+    "patient_id": null,
+    "raw_dx": "melanoma (more than 1.5 mm)"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Ngl057",
+    "path": "derm7pt\\release_v0\\images\\NGL\\Ngl057.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "804",
+    "patient_id": null,
+    "raw_dx": "melanoma (more than 1.5 mm)"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Nhl017",
+    "path": "derm7pt\\release_v0\\images\\NHL\\Nhl017.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "806",
+    "patient_id": null,
+    "raw_dx": "melanoma (more than 1.5 mm)"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Nil086",
+    "path": "derm7pt\\release_v0\\images\\NIL\\Nil086.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "808",
+    "patient_id": null,
+    "raw_dx": "melanoma (more than 1.5 mm)"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Gcl039",
+    "path": "derm7pt\\release_v0\\images\\Gcl\\Gcl039.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "818",
+    "patient_id": null,
+    "raw_dx": "melanoma (more than 1.5 mm)"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Nbl042",
+    "path": "derm7pt\\release_v0\\images\\NBL\\Nbl042.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "827",
+    "patient_id": null,
+    "raw_dx": "melanoma metastasis"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Nfl038",
+    "path": "derm7pt\\release_v0\\images\\NFL\\Nfl038.jpg",
+    "label": "OOD",
+    "label_id": -1,
+    "group": "830",
+    "patient_id": null,
+    "raw_dx": "melanosis"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Fhl008",
+    "path": "derm7pt\\release_v0\\images\\Fhl\\Fhl008.jpg",
+    "label": "OOD",
+    "label_id": -1,
+    "group": "837",
+    "patient_id": null,
+    "raw_dx": "melanosis"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Fhl014",
+    "path": "derm7pt\\release_v0\\images\\Fhl\\Fhl014.jpg",
+    "label": "OOD",
+    "label_id": -1,
+    "group": "840",
+    "patient_id": null,
+    "raw_dx": "melanosis"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Nbl088",
+    "path": "derm7pt\\release_v0\\images\\NBL\\Nbl088.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "859",
+    "patient_id": null,
+    "raw_dx": "reed or spitz nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Ncl095",
+    "path": "derm7pt\\release_v0\\images\\NCL\\Ncl095.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "865",
+    "patient_id": null,
+    "raw_dx": "reed or spitz nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Ndl074",
+    "path": "derm7pt\\release_v0\\images\\NDL\\Ndl074.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "878",
+    "patient_id": null,
+    "raw_dx": "reed or spitz nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Ndl081",
+    "path": "derm7pt\\release_v0\\images\\NDL\\Ndl081.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "880",
+    "patient_id": null,
+    "raw_dx": "reed or spitz nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Ngl078",
+    "path": "derm7pt\\release_v0\\images\\NGL\\Ngl078.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "887",
+    "patient_id": null,
+    "raw_dx": "reed or spitz nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Adl358",
+    "path": "derm7pt\\release_v0\\images\\Adl\\Adl358.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "905",
+    "patient_id": null,
+    "raw_dx": "reed or spitz nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Ael407",
+    "path": "derm7pt\\release_v0\\images\\Ael\\Ael407.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "910",
+    "patient_id": null,
+    "raw_dx": "reed or spitz nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Ael484",
+    "path": "derm7pt\\release_v0\\images\\Ael\\Ael484.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "912",
+    "patient_id": null,
+    "raw_dx": "reed or spitz nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Gal191",
+    "path": "derm7pt\\release_v0\\images\\Gal\\Gal191.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "915",
+    "patient_id": null,
+    "raw_dx": "reed or spitz nevus"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Nfl022",
+    "path": "derm7pt\\release_v0\\images\\NFL\\Nfl022.jpg",
+    "label": "BKL",
+    "label_id": 4,
+    "group": "947",
+    "patient_id": null,
+    "raw_dx": "seborrheic keratosis"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Gal130",
+    "path": "derm7pt\\release_v0\\images\\Gal\\Gal130.jpg",
+    "label": "BKL",
+    "label_id": 4,
+    "group": "962",
+    "patient_id": null,
+    "raw_dx": "seborrheic keratosis"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Ngl082",
+    "path": "derm7pt\\release_v0\\images\\NGL\\Ngl082.jpg",
+    "label": "VASC",
+    "label_id": 6,
+    "group": "996",
+    "patient_id": null,
+    "raw_dx": "vascular lesion"
+  },
+  {
+    "dataset": "Derm7pt",
+    "image_id": "Adl389",
+    "path": "derm7pt\\release_v0\\images\\Adl\\Adl389.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "1011",
+    "patient_id": null,
+    "raw_dx": "melanoma"
+  }
+]

@@ -1,0 +1,974 @@
+{
+  "md5_exact_overlap_old_test": 0,
+  "md5_exact_overlap_unused_pool": 0,
+  "dhash_exhaustive": {
+    "old_test_3092": {
+      "dhash64_min_dist_histogram_le20": {
+        "0": 2,
+        "1": 1,
+        "2": 14,
+        "3": 24,
+        "4": 59,
+        "5": 87,
+        "6": 143,
+        "7": 232,
+        "8": 301,
+        "9": 380,
+        "10": 384,
+        "11": 356,
+        "12": 309,
+        "13": 255,
+        "14": 213,
+        "15": 127,
+        "16": 91,
+        "17": 56,
+        "18": 38,
+        "19": 16,
+        "20": 2
+      },
+      "dhash64_min": 0,
+      "dhash64_count_le5": 187,
+      "dhash64_count_le8": 863,
+      "dhash64_count_le10": 1627,
+      "dhash256_min": 20,
+      "dhash256_count_le5": 0,
+      "dhash256_count_le10": 0
+    },
+    "unused_pool_11793": {
+      "dhash64_min_dist_histogram_le20": {
+        "0": 7,
+        "1": 20,
+        "2": 52,
+        "3": 88,
+        "4": 169,
+        "5": 292,
+        "6": 511,
+        "7": 817,
+        "8": 1110,
+        "9": 1368,
+        "10": 1505,
+        "11": 1348,
+        "12": 1302,
+        "13": 1009,
+        "14": 823,
+        "15": 585,
+        "16": 364,
+        "17": 221,
+        "18": 117,
+        "19": 59,
+        "20": 22
+      },
+      "dhash64_min": 0,
+      "dhash64_count_le5": 628,
+      "dhash64_count_le8": 3066,
+      "dhash64_count_le10": 5939,
+      "dhash256_min": 14,
+      "dhash256_count_le5": 0,
+      "dhash256_count_le10": 0
+    }
+  },
+  "cosine_nearest_old_test_vs_HAM": {
+    "name": "old_test_vs_HAM_cosine",
+    "n_query": 3092,
+    "min_max_cosine": 0.6779935956001282,
+    "median_max_cosine": 0.8872284889221191,
+    "p95_max_cosine": 0.9374471306800842,
+    "p99_max_cosine": 0.9478040933609009,
+    "max_cosine": 0.9584507942199707,
+    "counts_ge_thresholds": {
+      "0.9": 1151,
+      "0.92": 536,
+      "0.94": 117,
+      "0.95": 20,
+      "0.96": 0,
+      "0.97": 0,
+      "0.98": 0,
+      "0.99": 0
+    },
+    "top30_pairs": [
+      {
+        "query_image_id": "ISIC_0067318",
+        "ref_image_id": "ISIC_0033497",
+        "cosine_sim": 0.9584507942199707,
+        "query_label": "MEL",
+        "ref_label": "NV",
+        "query_missing_lesion_id": false,
+        "same_lesion_id": false
+      },
+      {
+        "query_image_id": "ISIC_0000537",
+        "ref_image_id": "ISIC_0030856",
+        "cosine_sim": 0.9579993486404419,
+        "query_label": "NV",
+        "ref_label": "NV",
+        "query_missing_lesion_id": true,
+        "same_lesion_id": false
+      },
+      {
+        "query_image_id": "ISIC_0062399",
+        "ref_image_id": "ISIC_0032799",
+        "cosine_sim": 0.9569453001022339,
+        "query_label": "BCC",
+        "ref_label": "BCC",
+        "query_missing_lesion_id": false,
+        "same_lesion_id": false
+      },
+      {
+        "query_image_id": "ISIC_0000125_downsampled",
+        "ref_image_id": "ISIC_0032891",
+        "cosine_sim": 0.9552006125450134,
+        "query_label": "NV",
+        "ref_label": "NV",
+        "query_missing_lesion_id": true,
+        "same_lesion_id": false
+      },
+      {
+        "query_image_id": "ISIC_0061688",
+        "ref_image_id": "ISIC_0026174",
+        "cosine_sim": 0.9551087617874146,
+        "query_label": "BKL",
+        "ref_label": "BKL",
+        "query_missing_lesion_id": false,
+        "same_lesion_id": false
+      },
+      {
+        "query_image_id": "ISIC_0065877",
+        "ref_image_id": "ISIC_0032799",
+        "cosine_sim": 0.9539993405342102,
+        "query_label": "BCC",
+        "ref_label": "BCC",
+        "query_missing_lesion_id": false,
+        "same_lesion_id": false
+      },
+      {
+        "query_image_id": "ISIC_0059756",
+        "ref_image_id": "ISIC_0026443",
+        "cosine_sim": 0.9539070725440979,
+        "query_label": "NV",
+        "ref_label": "BKL",
+        "query_missing_lesion_id": false,
+        "same_lesion_id": false
+      },
+      {
+        "query_image_id": "ISIC_0067000",
+        "ref_image_id": "ISIC_0024762",
+        "cosine_sim": 0.9538445472717285,
+        "query_label": "BCC",
+        "ref_label": "NV",
+        "query_missing_lesion_id": false,
+        "same_lesion_id": false
+      },
+      {
+        "query_image_id": "ISIC_0063883",
+        "ref_image_id": "ISIC_0024490",
+        "cosine_sim": 0.9536383152008057,
+        "query_label": "AK",
+        "ref_label": "BKL",
+        "query_missing_lesion_id": false,
+        "same_lesion_id": false
+      },
+      {
+        "query_image_id": "ISIC_0063825",
+        "ref_image_id": "ISIC_0024490",
+        "cosine_sim": 0.9528789520263672,
+        "query_label": "BCC",
+        "ref_label": "BKL",
+        "query_missing_lesion_id": false,
+        "same_lesion_id": false
+      },
+      {
+        "query_image_id": "ISIC_0070363",
+        "ref_image_id": "ISIC_0032870",
+        "cosine_sim": 0.9528673887252808,
+        "query_label": "MEL",
+        "ref_label": "MEL",
+        "query_missing_lesion_id": false,
+        "same_lesion_id": false
+      },
+      {
+        "query_image_id": "ISIC_0061294",
+        "ref_image_id": "ISIC_0029417",
+        "cosine_sim": 0.9528616666793823,
+        "query_label": "AK",
+        "ref_label": "AK",
+        "query_missing_lesion_id": false,
+        "same_lesion_id": false
+      },
+      {
+        "query_image_id": "ISIC_0066085",
+        "ref_image_id": "ISIC_0026276",
+        "cosine_sim": 0.952545702457428,
+        "query_label": "MEL",
+        "ref_label": "BKL",
+        "query_missing_lesion_id": false,
+        "same_lesion_id": false
+      },
+      {
+        "query_image_id": "ISIC_0060020",
+        "ref_image_id": "ISIC_0026697",
+        "cosine_sim": 0.9519143104553223,
+        "query_label": "BCC",
+        "ref_label": "MEL",
+        "query_missing_lesion_id": false,
+        "same_lesion_id": false
+      },
+      {
+        "query_image_id": "ISIC_0065636",
+        "ref_image_id": "ISIC_0025784",
+        "cosine_sim": 0.9511779546737671,
+        "query_label": "NV",
+        "ref_label": "NV",
+        "query_missing_lesion_id": false,
+        "same_lesion_id": false
+      },
+      {
+        "query_image_id": "ISIC_0063763",
+        "ref_image_id": "ISIC_0034160",
+        "cosine_sim": 0.9510073065757751,
+        "query_label": "BKL",
+        "ref_label": "BCC",
+        "query_missing_lesion_id": false,
+        "same_lesion_id": false
+      },
+      {
+        "query_image_id": "ISIC_0062925",
+        "ref_image_id": "ISIC_0032906",
+        "cosine_sim": 0.9508163928985596,
+        "query_label": "MEL",
+        "ref_label": "BCC",
+        "query_missing_lesion_id": false,
+        "same_lesion_id": false
+      },
+      {
+        "query_image_id": "ISIC_0065393",
+        "ref_image_id": "ISIC_0026157",
+        "cosine_sim": 0.950629472732544,
+        "query_label": "NV",
+        "ref_label": "NV",
+        "query_missing_lesion_id": false,
+        "same_lesion_id": false
+      },
+      {
+        "query_image_id": "ISIC_0056241",
+        "ref_image_id": "ISIC_0029417",
+        "cosine_sim": 0.9503775835037231,
+        "query_label": "BKL",
+        "ref_label": "AK",
+        "query_missing_lesion_id": false,
+        "same_lesion_id": false
+      },
+      {
+        "query_image_id": "ISIC_0069673",
+        "ref_image_id": "ISIC_0026014",
+        "cosine_sim": 0.9502083659172058,
+        "query_label": "BKL",
+        "ref_label": "AK",
+        "query_missing_lesion_id": false,
+        "same_lesion_id": false
+      },
+      {
+        "query_image_id": "ISIC_0072016",
+        "ref_image_id": "ISIC_0032891",
+        "cosine_sim": 0.9496310949325562,
+        "query_label": "NV",
+        "ref_label": "NV",
+        "query_missing_lesion_id": false,
+        "same_lesion_id": false
+      },
+      {
+        "query_image_id": "ISIC_0054191",
+        "ref_image_id": "ISIC_0030241",
+        "cosine_sim": 0.9490160942077637,
+        "query_label": "BCC",
+        "ref_label": "BKL",
+        "query_missing_lesion_id": false,
+        "same_lesion_id": false
+      },
+      {
+        "query_image_id": "ISIC_0059725",
+        "ref_image_id": "ISIC_0026091",
+        "cosine_sim": 0.9490082263946533,
+        "query_label": "BCC",
+        "ref_label": "BCC",
+        "query_missing_lesion_id": false,
+        "same_lesion_id": false
+      },
+      {
+        "query_image_id": "ISIC_0064248",
+        "ref_image_id": "ISIC_0030096",
+        "cosine_sim": 0.9488341808319092,
+        "query_label": "BCC",
+        "ref_label": "BCC",
+        "query_missing_lesion_id": false,
+        "same_lesion_id": false
+      },
+      {
+        "query_image_id": "ISIC_0069700",
+        "ref_image_id": "ISIC_0032891",
+        "cosine_sim": 0.9486793279647827,
+        "query_label": "NV",
+        "ref_label": "NV",
+        "query_missing_lesion_id": false,
+        "same_lesion_id": false
+      },
+      {
+        "query_image_id": "ISIC_0055024",
+        "ref_image_id": "ISIC_0025265",
+        "cosine_sim": 0.9486038684844971,
+        "query_label": "MEL",
+        "ref_label": "MEL",
+        "query_missing_lesion_id": false,
+        "same_lesion_id": false
+      },
+      {
+        "query_image_id": "ISIC_0000109_downsampled",
+        "ref_image_id": "ISIC_0030678",
+        "cosine_sim": 0.9485429525375366,
+        "query_label": "NV",
+        "ref_label": "NV",
+        "query_missing_lesion_id": true,
+        "same_lesion_id": false
+      },
+      {
+        "query_image_id": "ISIC_0063044",
+        "ref_image_id": "ISIC_0024489",
+        "cosine_sim": 0.948505163192749,
+        "query_label": "BCC",
+        "ref_label": "BKL",
+        "query_missing_lesion_id": false,
+        "same_lesion_id": false
+      },
+      {
+        "query_image_id": "ISIC_0010584",
+        "ref_image_id": "ISIC_0031363",
+        "cosine_sim": 0.9483405351638794,
+        "query_label": "NV",
+        "ref_label": "NV",
+        "query_missing_lesion_id": true,
+        "same_lesion_id": false
+      },
+      {
+        "query_image_id": "ISIC_0066178",
+        "ref_image_id": "ISIC_0026174",
+        "cosine_sim": 0.9480264186859131,
+        "query_label": "BKL",
+        "ref_label": "BKL",
+        "query_missing_lesion_id": false,
+        "same_lesion_id": false
+      }
+    ]
+  },
+  "cosine_nearest_unused_vs_HAM": {
+    "name": "unused_pool_vs_HAM_cosine",
+    "n_query": 11793,
+    "min_max_cosine": 0.6252481937408447,
+    "median_max_cosine": 0.8876893520355225,
+    "p95_max_cosine": 0.9375594854354858,
+    "p99_max_cosine": 0.9491272568702698,
+    "max_cosine": 0.9668164253234863,
+    "counts_ge_thresholds": {
+      "0.9": 4463,
+      "0.92": 2132,
+      "0.94": 452,
+      "0.95": 105,
+      "0.96": 8,
+      "0.97": 0,
+      "0.98": 0,
+      "0.99": 0
+    },
+    "top30_pairs": [
+      {
+        "query_image_id": "ISIC_0068933",
+        "ref_image_id": "ISIC_0034160",
+        "cosine_sim": 0.9668164253234863,
+        "query_label": "BCC",
+        "ref_label": "BCC",
+        "query_missing_lesion_id": false,
+        "same_lesion_id": false
+      },
+      {
+        "query_image_id": "ISIC_0072173",
+        "ref_image_id": "ISIC_0025557",
+        "cosine_sim": 0.9652000665664673,
+        "query_label": "MEL",
+        "ref_label": "BCC",
+        "query_missing_lesion_id": false,
+        "same_lesion_id": false
+      },
+      {
+        "query_image_id": "ISIC_0069000",
+        "ref_image_id": "ISIC_0034204",
+        "cosine_sim": 0.9625349640846252,
+        "query_label": "BCC",
+        "ref_label": "NV",
+        "query_missing_lesion_id": false,
+        "same_lesion_id": false
+      },
+      {
+        "query_image_id": "ISIC_0060687",
+        "ref_image_id": "ISIC_0034160",
+        "cosine_sim": 0.9624031782150269,
+        "query_label": "BCC",
+        "ref_label": "BCC",
+        "query_missing_lesion_id": false,
+        "same_lesion_id": false
+      },
+      {
+        "query_image_id": "ISIC_0069869",
+        "ref_image_id": "ISIC_0026174",
+        "cosine_sim": 0.961699366569519,
+        "query_label": "AK",
+        "ref_label": "BKL",
+        "query_missing_lesion_id": false,
+        "same_lesion_id": false
+      },
+      {
+        "query_image_id": "ISIC_0057339",
+        "ref_image_id": "ISIC_0027379",
+        "cosine_sim": 0.9605481028556824,
+        "query_label": "NV",
+        "ref_label": "NV",
+        "query_missing_lesion_id": false,
+        "same_lesion_id": false
+      },
+      {
+        "query_image_id": "ISIC_0060937",
+        "ref_image_id": "ISIC_0031293",
+        "cosine_sim": 0.9604034423828125,
+        "query_label": "MEL",
+        "ref_label": "NV",
+        "query_missing_lesion_id": false,
+        "same_lesion_id": false
+      },
+      {
+        "query_image_id": "ISIC_0058998",
+        "ref_image_id": "ISIC_0027802",
+        "cosine_sim": 0.9602913856506348,
+        "query_label": "NV",
+        "ref_label": "AK",
+        "query_missing_lesion_id": false,
+        "same_lesion_id": false
+      },
+      {
+        "query_image_id": "ISIC_0072441",
+        "ref_image_id": "ISIC_0034311",
+        "cosine_sim": 0.9597818851470947,
+        "query_label": "MEL",
+        "ref_label": "NV",
+        "query_missing_lesion_id": false,
+        "same_lesion_id": false
+      },
+      {
+        "query_image_id": "ISIC_0072602",
+        "ref_image_id": "ISIC_0032984",
+        "cosine_sim": 0.959739625453949,
+        "query_label": "BCC",
+        "ref_label": "MEL",
+        "query_missing_lesion_id": false,
+        "same_lesion_id": false
+      },
+      {
+        "query_image_id": "ISIC_0010569",
+        "ref_image_id": "ISIC_0027528",
+        "cosine_sim": 0.9593600034713745,
+        "query_label": "NV",
+        "ref_label": "NV",
+        "query_missing_lesion_id": true,
+        "same_lesion_id": false
+      },
+      {
+        "query_image_id": "ISIC_0065390",
+        "ref_image_id": "ISIC_0032906",
+        "cosine_sim": 0.9579563140869141,
+        "query_label": "NV",
+        "ref_label": "BCC",
+        "query_missing_lesion_id": false,
+        "same_lesion_id": false
+      },
+      {
+        "query_image_id": "ISIC_0055529",
+        "ref_image_id": "ISIC_0027062",
+        "cosine_sim": 0.9576948285102844,
+        "query_label": "BCC",
+        "ref_label": "NV",
+        "query_missing_lesion_id": false,
+        "same_lesion_id": false
+      },
+      {
+        "query_image_id": "ISIC_0053679",
+        "ref_image_id": "ISIC_0026014",
+        "cosine_sim": 0.9575744867324829,
+        "query_label": "AK",
+        "ref_label": "AK",
+        "query_missing_lesion_id": false,
+        "same_lesion_id": false
+      },
+      {
+        "query_image_id": "ISIC_0071176",
+        "ref_image_id": "ISIC_0033793",
+        "cosine_sim": 0.9575380086898804,
+        "query_label": "MEL",
+        "ref_label": "NV",
+        "query_missing_lesion_id": false,
+        "same_lesion_id": false
+      },
+      {
+        "query_image_id": "ISIC_0069257",
+        "ref_image_id": "ISIC_0034169",
+        "cosine_sim": 0.9572587013244629,
+        "query_label": "MEL",
+        "ref_label": "DF",
+        "query_missing_lesion_id": false,
+        "same_lesion_id": false
+      },
+      {
+        "query_image_id": "ISIC_0054467",
+        "ref_image_id": "ISIC_0034204",
+        "cosine_sim": 0.9572324156761169,
+        "query_label": "BCC",
+        "ref_label": "NV",
+        "query_missing_lesion_id": false,
+        "same_lesion_id": false
+      },
+      {
+        "query_image_id": "ISIC_0000522",
+        "ref_image_id": "ISIC_0029560",
+        "cosine_sim": 0.9570466876029968,
+        "query_label": "MEL",
+        "ref_label": "NV",
+        "query_missing_lesion_id": true,
+        "same_lesion_id": false
+      },
+      {
+        "query_image_id": "ISIC_0069014",
+        "ref_image_id": "ISIC_0026014",
+        "cosine_sim": 0.9570181965827942,
+        "query_label": "BCC",
+        "ref_label": "AK",
+        "query_missing_lesion_id": false,
+        "same_lesion_id": false
+      },
+      {
+        "query_image_id": "ISIC_0067274",
+        "ref_image_id": "ISIC_0032906",
+        "cosine_sim": 0.9569449424743652,
+        "query_label": "MEL",
+        "ref_label": "BCC",
+        "query_missing_lesion_id": false,
+        "same_lesion_id": false
+      },
+      {
+        "query_image_id": "ISIC_0053515",
+        "ref_image_id": "ISIC_0029417",
+        "cosine_sim": 0.9569392204284668,
+        "query_label": "AK",
+        "ref_label": "AK",
+        "query_missing_lesion_id": false,
+        "same_lesion_id": false
+      },
+      {
+        "query_image_id": "ISIC_0056468",
+        "ref_image_id": "ISIC_0033253",
+        "cosine_sim": 0.9567800760269165,
+        "query_label": "NV",
+        "ref_label": "NV",
+        "query_missing_lesion_id": false,
+        "same_lesion_id": false
+      },
+      {
+        "query_image_id": "ISIC_0071132",
+        "ref_image_id": "ISIC_0034201",
+        "cosine_sim": 0.9564741253852844,
+        "query_label": "MEL",
+        "ref_label": "BKL",
+        "query_missing_lesion_id": false,
+        "same_lesion_id": false
+      },
+      {
+        "query_image_id": "ISIC_0061474",
+        "ref_image_id": "ISIC_0033424",
+        "cosine_sim": 0.9563413858413696,
+        "query_label": "NV",
+        "ref_label": "MEL",
+        "query_missing_lesion_id": false,
+        "same_lesion_id": false
+      },
+      {
+        "query_image_id": "ISIC_0073063",
+        "ref_image_id": "ISIC_0026276",
+        "cosine_sim": 0.956321120262146,
+        "query_label": "BCC",
+        "ref_label": "BKL",
+        "query_missing_lesion_id": false,
+        "same_lesion_id": false
+      },
+      {
+        "query_image_id": "ISIC_0063936",
+        "ref_image_id": "ISIC_0032079",
+        "cosine_sim": 0.9563205242156982,
+        "query_label": "BCC",
+        "ref_label": "MEL",
+        "query_missing_lesion_id": false,
+        "same_lesion_id": false
+      },
+      {
+        "query_image_id": "ISIC_0072082",
+        "ref_image_id": "ISIC_0024489",
+        "cosine_sim": 0.9558727741241455,
+        "query_label": "BCC",
+        "ref_label": "BKL",
+        "query_missing_lesion_id": false,
+        "same_lesion_id": false
+      },
+      {
+        "query_image_id": "ISIC_0054176",
+        "ref_image_id": "ISIC_0033424",
+        "cosine_sim": 0.9557863473892212,
+        "query_label": "NV",
+        "ref_label": "MEL",
+        "query_missing_lesion_id": false,
+        "same_lesion_id": false
+      },
+      {
+        "query_image_id": "ISIC_0056846",
+        "ref_image_id": "ISIC_0032891",
+        "cosine_sim": 0.9556950330734253,
+        "query_label": "NV",
+        "ref_label": "NV",
+        "query_missing_lesion_id": false,
+        "same_lesion_id": false
+      },
+      {
+        "query_image_id": "ISIC_0067533",
+        "ref_image_id": "ISIC_0024431",
+        "cosine_sim": 0.9556654691696167,
+        "query_label": "NV",
+        "ref_label": "BCC",
+        "query_missing_lesion_id": false,
+        "same_lesion_id": false
+      }
+    ]
+  },
+  "confirm_pool_precheck_summary": {
+    "note": "本审计只使用图像哈希与 ImageNet 视觉特征余弦相似度，从未计算任何模型在该池上的标签预测指标。",
+    "cross_subset_shared_nonempty_lesion_ids": 0,
+    "n_unused_missing_lesion_id": 1659,
+    "n_old_test_missing_lesion_id": 425,
+    "unused_missing_lid_vs_old_test_nearest": {
+      "name": "unused_missing_lid_vs_all_old_test_cosine",
+      "n_query": 1659,
+      "min_max_cosine": 0.7539405822753906,
+      "median_max_cosine": 0.8894994854927063,
+      "p95_max_cosine": 0.9327199459075928,
+      "p99_max_cosine": 0.9470977187156677,
+      "max_cosine": 0.9735950231552124,
+      "counts_ge_thresholds": {
+        "0.9": 628,
+        "0.92": 260,
+        "0.94": 40,
+        "0.95": 14,
+        "0.96": 3,
+        "0.97": 1,
+        "0.98": 0,
+        "0.99": 0
+      },
+      "top30_pairs": [
+        {
+          "query_image_id": "ISIC_0014795_downsampled",
+          "ref_image_id": "ISIC_0000164",
+          "cosine_sim": 0.9735950231552124,
+          "query_label": "MEL",
+          "ref_label": "MEL",
+          "query_missing_lesion_id": true,
+          "same_lesion_id": false
+        },
+        {
+          "query_image_id": "ISIC_0015945_downsampled",
+          "ref_image_id": "ISIC_0015946_downsampled",
+          "cosine_sim": 0.9694841504096985,
+          "query_label": "NV",
+          "ref_label": "NV",
+          "query_missing_lesion_id": true,
+          "same_lesion_id": false
+        },
+        {
+          "query_image_id": "ISIC_0000247",
+          "ref_image_id": "ISIC_0072742",
+          "cosine_sim": 0.9617114663124084,
+          "query_label": "NV",
+          "ref_label": "NV",
+          "query_missing_lesion_id": true,
+          "same_lesion_id": false
+        },
+        {
+          "query_image_id": "ISIC_0000455_downsampled",
+          "ref_image_id": "ISIC_0000245",
+          "cosine_sim": 0.9589243531227112,
+          "query_label": "NV",
+          "ref_label": "NV",
+          "query_missing_lesion_id": true,
+          "same_lesion_id": false
+        },
+        {
+          "query_image_id": "ISIC_0011123",
+          "ref_image_id": "ISIC_0009883",
+          "cosine_sim": 0.9581650495529175,
+          "query_label": "NV",
+          "ref_label": "NV",
+          "query_missing_lesion_id": true,
+          "same_lesion_id": false
+        },
+        {
+          "query_image_id": "ISIC_0016024_downsampled",
+          "ref_image_id": "ISIC_0016022_downsampled",
+          "cosine_sim": 0.956480860710144,
+          "query_label": "NV",
+          "ref_label": "NV",
+          "query_missing_lesion_id": true,
+          "same_lesion_id": false
+        },
+        {
+          "query_image_id": "ISIC_0000269",
+          "ref_image_id": "ISIC_0000254",
+          "cosine_sim": 0.954075276851654,
+          "query_label": "NV",
+          "ref_label": "NV",
+          "query_missing_lesion_id": true,
+          "same_lesion_id": false
+        },
+        {
+          "query_image_id": "ISIC_0010481",
+          "ref_image_id": "ISIC_0009891",
+          "cosine_sim": 0.9538719654083252,
+          "query_label": "NV",
+          "ref_label": "NV",
+          "query_missing_lesion_id": true,
+          "same_lesion_id": false
+        },
+        {
+          "query_image_id": "ISIC_0000185_downsampled",
+          "ref_image_id": "ISIC_0015155_downsampled",
+          "cosine_sim": 0.9537984132766724,
+          "query_label": "NV",
+          "ref_label": "NV",
+          "query_missing_lesion_id": true,
+          "same_lesion_id": false
+        },
+        {
+          "query_image_id": "ISIC_0016068_downsampled",
+          "ref_image_id": "ISIC_0014423_downsampled",
+          "cosine_sim": 0.9526039361953735,
+          "query_label": "NV",
+          "ref_label": "MEL",
+          "query_missing_lesion_id": true,
+          "same_lesion_id": false
+        },
+        {
+          "query_image_id": "ISIC_0000324",
+          "ref_image_id": "ISIC_0000345",
+          "cosine_sim": 0.9520660638809204,
+          "query_label": "NV",
+          "ref_label": "NV",
+          "query_missing_lesion_id": true,
+          "same_lesion_id": false
+        },
+        {
+          "query_image_id": "ISIC_0000316",
+          "ref_image_id": "ISIC_0000328",
+          "cosine_sim": 0.9518829584121704,
+          "query_label": "NV",
+          "ref_label": "NV",
+          "query_missing_lesion_id": true,
+          "same_lesion_id": false
+        },
+        {
+          "query_image_id": "ISIC_0002673_downsampled",
+          "ref_image_id": "ISIC_0002879_downsampled",
+          "cosine_sim": 0.9518642425537109,
+          "query_label": "NV",
+          "ref_label": "NV",
+          "query_missing_lesion_id": true,
+          "same_lesion_id": false
+        },
+        {
+          "query_image_id": "ISIC_0011362",
+          "ref_image_id": "ISIC_0009891",
+          "cosine_sim": 0.9516041874885559,
+          "query_label": "NV",
+          "ref_label": "NV",
+          "query_missing_lesion_id": true,
+          "same_lesion_id": false
+        },
+        {
+          "query_image_id": "ISIC_0001372_downsampled",
+          "ref_image_id": "ISIC_0001871_downsampled",
+          "cosine_sim": 0.9494292736053467,
+          "query_label": "NV",
+          "ref_label": "NV",
+          "query_missing_lesion_id": true,
+          "same_lesion_id": false
+        },
+        {
+          "query_image_id": "ISIC_0010318",
+          "ref_image_id": "ISIC_0010467",
+          "cosine_sim": 0.9485411047935486,
+          "query_label": "NV",
+          "ref_label": "NV",
+          "query_missing_lesion_id": true,
+          "same_lesion_id": false
+        },
+        {
+          "query_image_id": "ISIC_0016050_downsampled",
+          "ref_image_id": "ISIC_0014263_downsampled",
+          "cosine_sim": 0.9471272230148315,
+          "query_label": "NV",
+          "ref_label": "NV",
+          "query_missing_lesion_id": true,
+          "same_lesion_id": false
+        },
+        {
+          "query_image_id": "ISIC_0014629_downsampled",
+          "ref_image_id": "ISIC_0014628_downsampled",
+          "cosine_sim": 0.9470763802528381,
+          "query_label": "BKL",
+          "ref_label": "BKL",
+          "query_missing_lesion_id": true,
+          "same_lesion_id": false
+        },
+        {
+          "query_image_id": "ISIC_0009917",
+          "ref_image_id": "ISIC_0009927",
+          "cosine_sim": 0.9464942216873169,
+          "query_label": "NV",
+          "ref_label": "MEL",
+          "query_missing_lesion_id": true,
+          "same_lesion_id": false
+        },
+        {
+          "query_image_id": "ISIC_0001148_downsampled",
+          "ref_image_id": "ISIC_0010265",
+          "cosine_sim": 0.9456424713134766,
+          "query_label": "MEL",
+          "ref_label": "MEL",
+          "query_missing_lesion_id": true,
+          "same_lesion_id": false
+        },
+        {
+          "query_image_id": "ISIC_0001142_downsampled",
+          "ref_image_id": "ISIC_0064899",
+          "cosine_sim": 0.9452341794967651,
+          "query_label": "MEL",
+          "ref_label": "BCC",
+          "query_missing_lesion_id": true,
+          "same_lesion_id": false
+        },
+        {
+          "query_image_id": "ISIC_0000253",
+          "ref_image_id": "ISIC_0059628",
+          "cosine_sim": 0.9451670050621033,
+          "query_label": "NV",
+          "ref_label": "MEL",
+          "query_missing_lesion_id": true,
+          "same_lesion_id": false
+        },
+        {
+          "query_image_id": "ISIC_0009889",
+          "ref_image_id": "ISIC_0009891",
+          "cosine_sim": 0.9448721408843994,
+          "query_label": "NV",
+          "ref_label": "NV",
+          "query_missing_lesion_id": true,
+          "same_lesion_id": false
+        },
+        {
+          "query_image_id": "ISIC_0015999_downsampled",
+          "ref_image_id": "ISIC_0012221_downsampled",
+          "cosine_sim": 0.9446200132369995,
+          "query_label": "NV",
+          "ref_label": "NV",
+          "query_missing_lesion_id": true,
+          "same_lesion_id": false
+        },
+        {
+          "query_image_id": "ISIC_0009884",
+          "ref_image_id": "ISIC_0011119",
+          "cosine_sim": 0.9442563056945801,
+          "query_label": "NV",
+          "ref_label": "NV",
+          "query_missing_lesion_id": true,
+          "same_lesion_id": false
+        },
+        {
+          "query_image_id": "ISIC_0015976_downsampled",
+          "ref_image_id": "ISIC_0015950_downsampled",
+          "cosine_sim": 0.9438584446907043,
+          "query_label": "NV",
+          "ref_label": "NV",
+          "query_missing_lesion_id": true,
+          "same_lesion_id": false
+        },
+        {
+          "query_image_id": "ISIC_0011176",
+          "ref_image_id": "ISIC_0011328",
+          "cosine_sim": 0.9434643387794495,
+          "query_label": "MEL",
+          "ref_label": "NV",
+          "query_missing_lesion_id": true,
+          "same_lesion_id": false
+        },
+        {
+          "query_image_id": "ISIC_0000184_downsampled",
+          "ref_image_id": "ISIC_0015310_downsampled",
+          "cosine_sim": 0.9434013366699219,
+          "query_label": "NV",
+          "ref_label": "NV",
+          "query_missing_lesion_id": true,
+          "same_lesion_id": false
+        },
+        {
+          "query_image_id": "ISIC_0005564_downsampled",
+          "ref_image_id": "ISIC_0001286_downsampled",
+          "cosine_sim": 0.9430506229400635,
+          "query_label": "NV",
+          "ref_label": "NV",
+          "query_missing_lesion_id": true,
+          "same_lesion_id": false
+        },
+        {
+          "query_image_id": "ISIC_0012155_downsampled",
+          "ref_image_id": "ISIC_0013150_downsampled",
+          "cosine_sim": 0.9422172904014587,
+          "query_label": "BKL",
+          "ref_label": "BKL",
+          "query_missing_lesion_id": true,
+          "same_lesion_id": false
+        }
+      ]
+    },
+    "exclusion_rule_unsupervised": "exclude unused-pool images whose group==image_id (missing lesion_id) and cosine similarity to any old-test image >= 0.96",
+    "excluded_from_confirm_for_cross_subset_similarity": [
+      "ISIC_0000247",
+      "ISIC_0014795_downsampled",
+      "ISIC_0015945_downsampled"
+    ],
+    "excluded_count_cross": 3,
+    "n_unused_with_cross_cos_ge_097": 1,
+    "n_unused_with_cross_cos_ge_098": 0,
+    "unused_vs_ham_cos_ge_096_ids": [
+      "ISIC_0057339",
+      "ISIC_0058998",
+      "ISIC_0060687",
+      "ISIC_0060937",
+      "ISIC_0068933",
+      "ISIC_0069000",
+      "ISIC_0069869",
+      "ISIC_0072173"
+    ],
+    "confirm_pool_ids_excluded_primary": [
+      "ISIC_0000247",
+      "ISIC_0014795_downsampled",
+      "ISIC_0015945_downsampled"
+    ]
+  },
+  "runtime_sec": 412.09457564353943
+}

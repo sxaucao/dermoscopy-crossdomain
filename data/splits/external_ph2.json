@@ -1,0 +1,2002 @@
+[
+  {
+    "dataset": "PH2",
+    "image_id": "IMD003",
+    "path": "ph2\\images\\IMD003.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD003",
+    "patient_id": null,
+    "raw_dx": "Common Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD009",
+    "path": "ph2\\images\\IMD009.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD009",
+    "patient_id": null,
+    "raw_dx": "Common Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD016",
+    "path": "ph2\\images\\IMD016.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD016",
+    "patient_id": null,
+    "raw_dx": "Common Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD022",
+    "path": "ph2\\images\\IMD022.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD022",
+    "patient_id": null,
+    "raw_dx": "Common Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD024",
+    "path": "ph2\\images\\IMD024.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD024",
+    "patient_id": null,
+    "raw_dx": "Common Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD025",
+    "path": "ph2\\images\\IMD025.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD025",
+    "patient_id": null,
+    "raw_dx": "Common Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD035",
+    "path": "ph2\\images\\IMD035.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD035",
+    "patient_id": null,
+    "raw_dx": "Common Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD038",
+    "path": "ph2\\images\\IMD038.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD038",
+    "patient_id": null,
+    "raw_dx": "Common Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD042",
+    "path": "ph2\\images\\IMD042.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD042",
+    "patient_id": null,
+    "raw_dx": "Common Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD044",
+    "path": "ph2\\images\\IMD044.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD044",
+    "patient_id": null,
+    "raw_dx": "Common Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD045",
+    "path": "ph2\\images\\IMD045.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD045",
+    "patient_id": null,
+    "raw_dx": "Common Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD050",
+    "path": "ph2\\images\\IMD050.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD050",
+    "patient_id": null,
+    "raw_dx": "Common Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD092",
+    "path": "ph2\\images\\IMD092.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD092",
+    "patient_id": null,
+    "raw_dx": "Common Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD101",
+    "path": "ph2\\images\\IMD101.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD101",
+    "patient_id": null,
+    "raw_dx": "Common Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD103",
+    "path": "ph2\\images\\IMD103.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD103",
+    "patient_id": null,
+    "raw_dx": "Common Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD112",
+    "path": "ph2\\images\\IMD112.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD112",
+    "patient_id": null,
+    "raw_dx": "Common Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD118",
+    "path": "ph2\\images\\IMD118.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD118",
+    "patient_id": null,
+    "raw_dx": "Common Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD125",
+    "path": "ph2\\images\\IMD125.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD125",
+    "patient_id": null,
+    "raw_dx": "Common Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD132",
+    "path": "ph2\\images\\IMD132.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD132",
+    "patient_id": null,
+    "raw_dx": "Common Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD134",
+    "path": "ph2\\images\\IMD134.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD134",
+    "patient_id": null,
+    "raw_dx": "Common Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD135",
+    "path": "ph2\\images\\IMD135.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD135",
+    "patient_id": null,
+    "raw_dx": "Common Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD144",
+    "path": "ph2\\images\\IMD144.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD144",
+    "patient_id": null,
+    "raw_dx": "Common Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD146",
+    "path": "ph2\\images\\IMD146.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD146",
+    "patient_id": null,
+    "raw_dx": "Common Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD147",
+    "path": "ph2\\images\\IMD147.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD147",
+    "patient_id": null,
+    "raw_dx": "Common Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD150",
+    "path": "ph2\\images\\IMD150.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD150",
+    "patient_id": null,
+    "raw_dx": "Common Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD152",
+    "path": "ph2\\images\\IMD152.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD152",
+    "patient_id": null,
+    "raw_dx": "Common Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD156",
+    "path": "ph2\\images\\IMD156.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD156",
+    "patient_id": null,
+    "raw_dx": "Common Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD159",
+    "path": "ph2\\images\\IMD159.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD159",
+    "patient_id": null,
+    "raw_dx": "Common Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD161",
+    "path": "ph2\\images\\IMD161.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD161",
+    "patient_id": null,
+    "raw_dx": "Common Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD162",
+    "path": "ph2\\images\\IMD162.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD162",
+    "patient_id": null,
+    "raw_dx": "Common Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD175",
+    "path": "ph2\\images\\IMD175.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD175",
+    "patient_id": null,
+    "raw_dx": "Common Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD177",
+    "path": "ph2\\images\\IMD177.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD177",
+    "patient_id": null,
+    "raw_dx": "Common Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD182",
+    "path": "ph2\\images\\IMD182.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD182",
+    "patient_id": null,
+    "raw_dx": "Common Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD198",
+    "path": "ph2\\images\\IMD198.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD198",
+    "patient_id": null,
+    "raw_dx": "Common Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD200",
+    "path": "ph2\\images\\IMD200.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD200",
+    "patient_id": null,
+    "raw_dx": "Common Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD010",
+    "path": "ph2\\images\\IMD010.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD010",
+    "patient_id": null,
+    "raw_dx": "Common Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD017",
+    "path": "ph2\\images\\IMD017.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD017",
+    "patient_id": null,
+    "raw_dx": "Common Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD020",
+    "path": "ph2\\images\\IMD020.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD020",
+    "patient_id": null,
+    "raw_dx": "Common Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD039",
+    "path": "ph2\\images\\IMD039.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD039",
+    "patient_id": null,
+    "raw_dx": "Common Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD041",
+    "path": "ph2\\images\\IMD041.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD041",
+    "patient_id": null,
+    "raw_dx": "Common Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD105",
+    "path": "ph2\\images\\IMD105.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD105",
+    "patient_id": null,
+    "raw_dx": "Common Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD107",
+    "path": "ph2\\images\\IMD107.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD107",
+    "patient_id": null,
+    "raw_dx": "Common Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD108",
+    "path": "ph2\\images\\IMD108.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD108",
+    "patient_id": null,
+    "raw_dx": "Common Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD133",
+    "path": "ph2\\images\\IMD133.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD133",
+    "patient_id": null,
+    "raw_dx": "Common Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD142",
+    "path": "ph2\\images\\IMD142.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD142",
+    "patient_id": null,
+    "raw_dx": "Common Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD143",
+    "path": "ph2\\images\\IMD143.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD143",
+    "patient_id": null,
+    "raw_dx": "Common Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD160",
+    "path": "ph2\\images\\IMD160.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD160",
+    "patient_id": null,
+    "raw_dx": "Common Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD173",
+    "path": "ph2\\images\\IMD173.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD173",
+    "patient_id": null,
+    "raw_dx": "Common Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD176",
+    "path": "ph2\\images\\IMD176.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD176",
+    "patient_id": null,
+    "raw_dx": "Common Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD196",
+    "path": "ph2\\images\\IMD196.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD196",
+    "patient_id": null,
+    "raw_dx": "Common Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD197",
+    "path": "ph2\\images\\IMD197.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD197",
+    "patient_id": null,
+    "raw_dx": "Common Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD199",
+    "path": "ph2\\images\\IMD199.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD199",
+    "patient_id": null,
+    "raw_dx": "Common Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD203",
+    "path": "ph2\\images\\IMD203.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD203",
+    "patient_id": null,
+    "raw_dx": "Common Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD204",
+    "path": "ph2\\images\\IMD204.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD204",
+    "patient_id": null,
+    "raw_dx": "Common Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD206",
+    "path": "ph2\\images\\IMD206.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD206",
+    "patient_id": null,
+    "raw_dx": "Common Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD207",
+    "path": "ph2\\images\\IMD207.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD207",
+    "patient_id": null,
+    "raw_dx": "Common Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD208",
+    "path": "ph2\\images\\IMD208.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD208",
+    "patient_id": null,
+    "raw_dx": "Common Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD364",
+    "path": "ph2\\images\\IMD364.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD364",
+    "patient_id": null,
+    "raw_dx": "Common Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD365",
+    "path": "ph2\\images\\IMD365.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD365",
+    "patient_id": null,
+    "raw_dx": "Common Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD367",
+    "path": "ph2\\images\\IMD367.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD367",
+    "patient_id": null,
+    "raw_dx": "Common Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD371",
+    "path": "ph2\\images\\IMD371.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD371",
+    "patient_id": null,
+    "raw_dx": "Common Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD372",
+    "path": "ph2\\images\\IMD372.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD372",
+    "patient_id": null,
+    "raw_dx": "Common Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD374",
+    "path": "ph2\\images\\IMD374.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD374",
+    "patient_id": null,
+    "raw_dx": "Common Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD375",
+    "path": "ph2\\images\\IMD375.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD375",
+    "patient_id": null,
+    "raw_dx": "Common Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD378",
+    "path": "ph2\\images\\IMD378.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD378",
+    "patient_id": null,
+    "raw_dx": "Common Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD379",
+    "path": "ph2\\images\\IMD379.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD379",
+    "patient_id": null,
+    "raw_dx": "Common Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD380",
+    "path": "ph2\\images\\IMD380.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD380",
+    "patient_id": null,
+    "raw_dx": "Common Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD381",
+    "path": "ph2\\images\\IMD381.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD381",
+    "patient_id": null,
+    "raw_dx": "Common Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD383",
+    "path": "ph2\\images\\IMD383.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD383",
+    "patient_id": null,
+    "raw_dx": "Common Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD384",
+    "path": "ph2\\images\\IMD384.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD384",
+    "patient_id": null,
+    "raw_dx": "Common Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD385",
+    "path": "ph2\\images\\IMD385.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD385",
+    "patient_id": null,
+    "raw_dx": "Common Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD389",
+    "path": "ph2\\images\\IMD389.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD389",
+    "patient_id": null,
+    "raw_dx": "Common Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD390",
+    "path": "ph2\\images\\IMD390.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD390",
+    "patient_id": null,
+    "raw_dx": "Common Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD392",
+    "path": "ph2\\images\\IMD392.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD392",
+    "patient_id": null,
+    "raw_dx": "Common Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD394",
+    "path": "ph2\\images\\IMD394.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD394",
+    "patient_id": null,
+    "raw_dx": "Common Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD395",
+    "path": "ph2\\images\\IMD395.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD395",
+    "patient_id": null,
+    "raw_dx": "Common Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD397",
+    "path": "ph2\\images\\IMD397.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD397",
+    "patient_id": null,
+    "raw_dx": "Common Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD399",
+    "path": "ph2\\images\\IMD399.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD399",
+    "patient_id": null,
+    "raw_dx": "Common Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD400",
+    "path": "ph2\\images\\IMD400.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD400",
+    "patient_id": null,
+    "raw_dx": "Common Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD402",
+    "path": "ph2\\images\\IMD402.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD402",
+    "patient_id": null,
+    "raw_dx": "Common Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD002",
+    "path": "ph2\\images\\IMD002.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD002",
+    "patient_id": null,
+    "raw_dx": "Atypical Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD004",
+    "path": "ph2\\images\\IMD004.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD004",
+    "patient_id": null,
+    "raw_dx": "Atypical Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD013",
+    "path": "ph2\\images\\IMD013.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD013",
+    "patient_id": null,
+    "raw_dx": "Atypical Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD015",
+    "path": "ph2\\images\\IMD015.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD015",
+    "patient_id": null,
+    "raw_dx": "Atypical Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD019",
+    "path": "ph2\\images\\IMD019.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD019",
+    "patient_id": null,
+    "raw_dx": "Atypical Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD021",
+    "path": "ph2\\images\\IMD021.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD021",
+    "patient_id": null,
+    "raw_dx": "Atypical Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD027",
+    "path": "ph2\\images\\IMD027.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD027",
+    "patient_id": null,
+    "raw_dx": "Atypical Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD030",
+    "path": "ph2\\images\\IMD030.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD030",
+    "patient_id": null,
+    "raw_dx": "Atypical Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD032",
+    "path": "ph2\\images\\IMD032.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD032",
+    "patient_id": null,
+    "raw_dx": "Atypical Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD033",
+    "path": "ph2\\images\\IMD033.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD033",
+    "patient_id": null,
+    "raw_dx": "Atypical Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD037",
+    "path": "ph2\\images\\IMD037.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD037",
+    "patient_id": null,
+    "raw_dx": "Atypical Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD040",
+    "path": "ph2\\images\\IMD040.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD040",
+    "patient_id": null,
+    "raw_dx": "Atypical Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD043",
+    "path": "ph2\\images\\IMD043.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD043",
+    "patient_id": null,
+    "raw_dx": "Atypical Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD047",
+    "path": "ph2\\images\\IMD047.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD047",
+    "patient_id": null,
+    "raw_dx": "Atypical Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD048",
+    "path": "ph2\\images\\IMD048.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD048",
+    "patient_id": null,
+    "raw_dx": "Atypical Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD049",
+    "path": "ph2\\images\\IMD049.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD049",
+    "patient_id": null,
+    "raw_dx": "Atypical Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD057",
+    "path": "ph2\\images\\IMD057.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD057",
+    "patient_id": null,
+    "raw_dx": "Atypical Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD075",
+    "path": "ph2\\images\\IMD075.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD075",
+    "patient_id": null,
+    "raw_dx": "Atypical Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD076",
+    "path": "ph2\\images\\IMD076.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD076",
+    "patient_id": null,
+    "raw_dx": "Atypical Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD078",
+    "path": "ph2\\images\\IMD078.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD078",
+    "patient_id": null,
+    "raw_dx": "Atypical Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD120",
+    "path": "ph2\\images\\IMD120.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD120",
+    "patient_id": null,
+    "raw_dx": "Atypical Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD126",
+    "path": "ph2\\images\\IMD126.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD126",
+    "patient_id": null,
+    "raw_dx": "Atypical Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD137",
+    "path": "ph2\\images\\IMD137.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD137",
+    "patient_id": null,
+    "raw_dx": "Atypical Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD138",
+    "path": "ph2\\images\\IMD138.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD138",
+    "patient_id": null,
+    "raw_dx": "Atypical Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD139",
+    "path": "ph2\\images\\IMD139.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD139",
+    "patient_id": null,
+    "raw_dx": "Atypical Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD140",
+    "path": "ph2\\images\\IMD140.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD140",
+    "patient_id": null,
+    "raw_dx": "Atypical Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD149",
+    "path": "ph2\\images\\IMD149.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD149",
+    "patient_id": null,
+    "raw_dx": "Atypical Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD153",
+    "path": "ph2\\images\\IMD153.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD153",
+    "patient_id": null,
+    "raw_dx": "Atypical Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD157",
+    "path": "ph2\\images\\IMD157.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD157",
+    "patient_id": null,
+    "raw_dx": "Atypical Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD164",
+    "path": "ph2\\images\\IMD164.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD164",
+    "patient_id": null,
+    "raw_dx": "Atypical Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD166",
+    "path": "ph2\\images\\IMD166.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD166",
+    "patient_id": null,
+    "raw_dx": "Atypical Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD169",
+    "path": "ph2\\images\\IMD169.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD169",
+    "patient_id": null,
+    "raw_dx": "Atypical Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD171",
+    "path": "ph2\\images\\IMD171.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD171",
+    "patient_id": null,
+    "raw_dx": "Atypical Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD210",
+    "path": "ph2\\images\\IMD210.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD210",
+    "patient_id": null,
+    "raw_dx": "Atypical Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD347",
+    "path": "ph2\\images\\IMD347.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD347",
+    "patient_id": null,
+    "raw_dx": "Atypical Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD155",
+    "path": "ph2\\images\\IMD155.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD155",
+    "patient_id": null,
+    "raw_dx": "Atypical Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD376",
+    "path": "ph2\\images\\IMD376.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD376",
+    "patient_id": null,
+    "raw_dx": "Atypical Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD006",
+    "path": "ph2\\images\\IMD006.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD006",
+    "patient_id": null,
+    "raw_dx": "Atypical Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD008",
+    "path": "ph2\\images\\IMD008.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD008",
+    "patient_id": null,
+    "raw_dx": "Atypical Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD014",
+    "path": "ph2\\images\\IMD014.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD014",
+    "patient_id": null,
+    "raw_dx": "Atypical Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD018",
+    "path": "ph2\\images\\IMD018.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD018",
+    "patient_id": null,
+    "raw_dx": "Atypical Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD023",
+    "path": "ph2\\images\\IMD023.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD023",
+    "patient_id": null,
+    "raw_dx": "Atypical Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD031",
+    "path": "ph2\\images\\IMD031.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD031",
+    "patient_id": null,
+    "raw_dx": "Atypical Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD036",
+    "path": "ph2\\images\\IMD036.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD036",
+    "patient_id": null,
+    "raw_dx": "Atypical Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD154",
+    "path": "ph2\\images\\IMD154.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD154",
+    "patient_id": null,
+    "raw_dx": "Atypical Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD170",
+    "path": "ph2\\images\\IMD170.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD170",
+    "patient_id": null,
+    "raw_dx": "Atypical Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD226",
+    "path": "ph2\\images\\IMD226.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD226",
+    "patient_id": null,
+    "raw_dx": "Atypical Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD243",
+    "path": "ph2\\images\\IMD243.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD243",
+    "patient_id": null,
+    "raw_dx": "Atypical Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD251",
+    "path": "ph2\\images\\IMD251.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD251",
+    "patient_id": null,
+    "raw_dx": "Atypical Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD254",
+    "path": "ph2\\images\\IMD254.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD254",
+    "patient_id": null,
+    "raw_dx": "Atypical Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD256",
+    "path": "ph2\\images\\IMD256.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD256",
+    "patient_id": null,
+    "raw_dx": "Atypical Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD278",
+    "path": "ph2\\images\\IMD278.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD278",
+    "patient_id": null,
+    "raw_dx": "Atypical Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD279",
+    "path": "ph2\\images\\IMD279.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD279",
+    "patient_id": null,
+    "raw_dx": "Atypical Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD280",
+    "path": "ph2\\images\\IMD280.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD280",
+    "patient_id": null,
+    "raw_dx": "Atypical Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD304",
+    "path": "ph2\\images\\IMD304.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD304",
+    "patient_id": null,
+    "raw_dx": "Atypical Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD305",
+    "path": "ph2\\images\\IMD305.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD305",
+    "patient_id": null,
+    "raw_dx": "Atypical Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD306",
+    "path": "ph2\\images\\IMD306.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD306",
+    "patient_id": null,
+    "raw_dx": "Atypical Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD312",
+    "path": "ph2\\images\\IMD312.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD312",
+    "patient_id": null,
+    "raw_dx": "Atypical Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD328",
+    "path": "ph2\\images\\IMD328.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD328",
+    "patient_id": null,
+    "raw_dx": "Atypical Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD331",
+    "path": "ph2\\images\\IMD331.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD331",
+    "patient_id": null,
+    "raw_dx": "Atypical Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD339",
+    "path": "ph2\\images\\IMD339.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD339",
+    "patient_id": null,
+    "raw_dx": "Atypical Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD356",
+    "path": "ph2\\images\\IMD356.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD356",
+    "patient_id": null,
+    "raw_dx": "Atypical Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD360",
+    "path": "ph2\\images\\IMD360.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD360",
+    "patient_id": null,
+    "raw_dx": "Atypical Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD368",
+    "path": "ph2\\images\\IMD368.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD368",
+    "patient_id": null,
+    "raw_dx": "Atypical Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD369",
+    "path": "ph2\\images\\IMD369.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD369",
+    "patient_id": null,
+    "raw_dx": "Atypical Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD370",
+    "path": "ph2\\images\\IMD370.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD370",
+    "patient_id": null,
+    "raw_dx": "Atypical Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD382",
+    "path": "ph2\\images\\IMD382.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD382",
+    "patient_id": null,
+    "raw_dx": "Atypical Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD386",
+    "path": "ph2\\images\\IMD386.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD386",
+    "patient_id": null,
+    "raw_dx": "Atypical Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD388",
+    "path": "ph2\\images\\IMD388.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD388",
+    "patient_id": null,
+    "raw_dx": "Atypical Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD393",
+    "path": "ph2\\images\\IMD393.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD393",
+    "patient_id": null,
+    "raw_dx": "Atypical Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD396",
+    "path": "ph2\\images\\IMD396.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD396",
+    "patient_id": null,
+    "raw_dx": "Atypical Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD398",
+    "path": "ph2\\images\\IMD398.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD398",
+    "patient_id": null,
+    "raw_dx": "Atypical Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD427",
+    "path": "ph2\\images\\IMD427.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD427",
+    "patient_id": null,
+    "raw_dx": "Atypical Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD430",
+    "path": "ph2\\images\\IMD430.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD430",
+    "patient_id": null,
+    "raw_dx": "Atypical Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD431",
+    "path": "ph2\\images\\IMD431.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD431",
+    "patient_id": null,
+    "raw_dx": "Atypical Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD432",
+    "path": "ph2\\images\\IMD432.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD432",
+    "patient_id": null,
+    "raw_dx": "Atypical Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD433",
+    "path": "ph2\\images\\IMD433.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD433",
+    "patient_id": null,
+    "raw_dx": "Atypical Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD434",
+    "path": "ph2\\images\\IMD434.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD434",
+    "patient_id": null,
+    "raw_dx": "Atypical Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD436",
+    "path": "ph2\\images\\IMD436.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD436",
+    "patient_id": null,
+    "raw_dx": "Atypical Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD437",
+    "path": "ph2\\images\\IMD437.jpg",
+    "label": "NV",
+    "label_id": 1,
+    "group": "IMD437",
+    "patient_id": null,
+    "raw_dx": "Atypical Nevus"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD058",
+    "path": "ph2\\images\\IMD058.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "IMD058",
+    "patient_id": null,
+    "raw_dx": "Melanoma"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD061",
+    "path": "ph2\\images\\IMD061.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "IMD061",
+    "patient_id": null,
+    "raw_dx": "Melanoma"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD063",
+    "path": "ph2\\images\\IMD063.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "IMD063",
+    "patient_id": null,
+    "raw_dx": "Melanoma"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD064",
+    "path": "ph2\\images\\IMD064.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "IMD064",
+    "patient_id": null,
+    "raw_dx": "Melanoma"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD065",
+    "path": "ph2\\images\\IMD065.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "IMD065",
+    "patient_id": null,
+    "raw_dx": "Melanoma"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD080",
+    "path": "ph2\\images\\IMD080.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "IMD080",
+    "patient_id": null,
+    "raw_dx": "Melanoma"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD085",
+    "path": "ph2\\images\\IMD085.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "IMD085",
+    "patient_id": null,
+    "raw_dx": "Melanoma"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD088",
+    "path": "ph2\\images\\IMD088.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "IMD088",
+    "patient_id": null,
+    "raw_dx": "Melanoma"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD090",
+    "path": "ph2\\images\\IMD090.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "IMD090",
+    "patient_id": null,
+    "raw_dx": "Melanoma"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD091",
+    "path": "ph2\\images\\IMD091.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "IMD091",
+    "patient_id": null,
+    "raw_dx": "Melanoma"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD168",
+    "path": "ph2\\images\\IMD168.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "IMD168",
+    "patient_id": null,
+    "raw_dx": "Melanoma"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD211",
+    "path": "ph2\\images\\IMD211.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "IMD211",
+    "patient_id": null,
+    "raw_dx": "Melanoma"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD219",
+    "path": "ph2\\images\\IMD219.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "IMD219",
+    "patient_id": null,
+    "raw_dx": "Melanoma"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD240",
+    "path": "ph2\\images\\IMD240.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "IMD240",
+    "patient_id": null,
+    "raw_dx": "Melanoma"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD242",
+    "path": "ph2\\images\\IMD242.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "IMD242",
+    "patient_id": null,
+    "raw_dx": "Melanoma"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD284",
+    "path": "ph2\\images\\IMD284.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "IMD284",
+    "patient_id": null,
+    "raw_dx": "Melanoma"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD285",
+    "path": "ph2\\images\\IMD285.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "IMD285",
+    "patient_id": null,
+    "raw_dx": "Melanoma"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD348",
+    "path": "ph2\\images\\IMD348.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "IMD348",
+    "patient_id": null,
+    "raw_dx": "Melanoma"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD349",
+    "path": "ph2\\images\\IMD349.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "IMD349",
+    "patient_id": null,
+    "raw_dx": "Melanoma"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD403",
+    "path": "ph2\\images\\IMD403.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "IMD403",
+    "patient_id": null,
+    "raw_dx": "Melanoma"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD404",
+    "path": "ph2\\images\\IMD404.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "IMD404",
+    "patient_id": null,
+    "raw_dx": "Melanoma"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD405",
+    "path": "ph2\\images\\IMD405.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "IMD405",
+    "patient_id": null,
+    "raw_dx": "Melanoma"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD407",
+    "path": "ph2\\images\\IMD407.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "IMD407",
+    "patient_id": null,
+    "raw_dx": "Melanoma"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD408",
+    "path": "ph2\\images\\IMD408.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "IMD408",
+    "patient_id": null,
+    "raw_dx": "Melanoma"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD409",
+    "path": "ph2\\images\\IMD409.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "IMD409",
+    "patient_id": null,
+    "raw_dx": "Melanoma"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD410",
+    "path": "ph2\\images\\IMD410.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "IMD410",
+    "patient_id": null,
+    "raw_dx": "Melanoma"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD413",
+    "path": "ph2\\images\\IMD413.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "IMD413",
+    "patient_id": null,
+    "raw_dx": "Melanoma"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD417",
+    "path": "ph2\\images\\IMD417.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "IMD417",
+    "patient_id": null,
+    "raw_dx": "Melanoma"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD418",
+    "path": "ph2\\images\\IMD418.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "IMD418",
+    "patient_id": null,
+    "raw_dx": "Melanoma"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD419",
+    "path": "ph2\\images\\IMD419.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "IMD419",
+    "patient_id": null,
+    "raw_dx": "Melanoma"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD406",
+    "path": "ph2\\images\\IMD406.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "IMD406",
+    "patient_id": null,
+    "raw_dx": "Melanoma"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD411",
+    "path": "ph2\\images\\IMD411.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "IMD411",
+    "patient_id": null,
+    "raw_dx": "Melanoma"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD420",
+    "path": "ph2\\images\\IMD420.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "IMD420",
+    "patient_id": null,
+    "raw_dx": "Melanoma"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD421",
+    "path": "ph2\\images\\IMD421.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "IMD421",
+    "patient_id": null,
+    "raw_dx": "Melanoma"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD423",
+    "path": "ph2\\images\\IMD423.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "IMD423",
+    "patient_id": null,
+    "raw_dx": "Melanoma"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD424",
+    "path": "ph2\\images\\IMD424.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "IMD424",
+    "patient_id": null,
+    "raw_dx": "Melanoma"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD425",
+    "path": "ph2\\images\\IMD425.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "IMD425",
+    "patient_id": null,
+    "raw_dx": "Melanoma"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD426",
+    "path": "ph2\\images\\IMD426.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "IMD426",
+    "patient_id": null,
+    "raw_dx": "Melanoma"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD429",
+    "path": "ph2\\images\\IMD429.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "IMD429",
+    "patient_id": null,
+    "raw_dx": "Melanoma"
+  },
+  {
+    "dataset": "PH2",
+    "image_id": "IMD435",
+    "path": "ph2\\images\\IMD435.jpg",
+    "label": "MEL",
+    "label_id": 0,
+    "group": "IMD435",
+    "patient_id": null,
+    "raw_dx": "Melanoma"
+  }
+]

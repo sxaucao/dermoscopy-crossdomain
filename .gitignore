@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+data/raw/
+data/processed/
+results_v3_clean/ckpt_*.pt
+results_v3_clean/probs_*.npz
+results_v3_clean/confirm_probs_cache.npz
+results_v3_clean/_stage_c_bootstrap_partial.json
+results_v3_clean/logs/

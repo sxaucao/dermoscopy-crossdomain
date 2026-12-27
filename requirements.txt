@@ -1,0 +1,10 @@
+# Tested with Python 3.12.10 and CUDA 12.8
+torch>=2.7.0
+torchvision>=0.22.0
+numpy>=2.0.0
+scipy>=1.16.0
+scikit-learn>=1.7.0
+matplotlib>=3.10.0
+pandas>=2.2.0
+Pillow>=10.0.0
+lxml>=5.0.0

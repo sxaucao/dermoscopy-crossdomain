@@ -1,0 +1,180 @@
+{
+  "cfg": "m0_s42",
+  "args": {
+    "mode": "single",
+    "model_type": "resnet34",
+    "head": "l2norm",
+    "aug": "base",
+    "epochs": 5,
+    "batch": 8,
+    "lr": 0.0001,
+    "class_balanced": 0,
+    "anchor_p": 0.0,
+    "subdomain_uniform": 0,
+    "ckpt_select": "full_val",
+    "edl_kl_weight": 1.0,
+    "edl_anneal_epochs": 10,
+    "groupdro_eta": 0.01,
+    "dann_lambda": 1.0,
+    "seed": 42,
+    "tag": "m0_s42",
+    "out_dir": "results_v3_clean",
+    "limit_train": 0,
+    "limit_eval": 0,
+    "force": false
+  },
+  "sub_order": [
+    "rosendahl",
+    "vidir_modern",
+    "vidir_molemax",
+    "vienna_dias"
+  ],
+  "checkpoint_selection": "full_val",
+  "class_counts_train": [
+    896,
+    5358,
+    397,
+    259,
+    887,
+    97,
+    118
+  ],
+  "class_weights": [
+    0.29222145676612854,
+    0.060377560555934906,
+    0.6434431672096252,
+    0.9795362949371338,
+    0.29505565762519836,
+    2.5944244861602783,
+    2.134941339492798
+  ],
+  "reliability": null,
+  "per_expert": {
+    "single": {
+      "best_sel_bacc": 0.3610266538306203,
+      "history": [
+        {
+          "epoch": 1,
+          "loss": 1.2617121755154324,
+          "val_bacc": 0.23795984075074747,
+          "time_s": 86.78916621208191
+        },
+        {
+          "epoch": 2,
+          "loss": 0.9191418582953873,
+          "val_bacc": 0.2813638306491741,
+          "time_s": 64.17124247550964
+        },
+        {
+          "epoch": 3,
+          "loss": 0.8055508690242225,
+          "val_bacc": 0.3382739881262621,
+          "time_s": 64.52679562568665
+        },
+        {
+          "epoch": 4,
+          "loss": 0.7366576758076177,
+          "val_bacc": 0.3478462745964226,
+          "time_s": 64.66109609603882
+        },
+        {
+          "epoch": 5,
+          "loss": 0.7045294089401833,
+          "val_bacc": 0.3610266538306203,
+          "time_s": 64.7780659198761
+        }
+      ]
+    }
+  },
+  "metrics": {
+    "val": {
+      "accuracy": 0.7763354967548677,
+      "balanced_accuracy": 0.3610266538306203,
+      "macro_f1": 0.3475370871285371,
+      "macro_precision": 0.3614179067115533,
+      "n": 2003,
+      "n_classes_present": 7,
+      "aurc": 0.0657603739091815,
+      "sens_MEL": 0.24423963133640553,
+      "prec_MEL": 0.5824175824175825,
+      "sens_NV": 0.9591685226429102,
+      "prec_NV": 0.8416938110749186,
+      "sens_BCC": 0.7435897435897436,
+      "prec_BCC": 0.5058139534883721,
+      "sens_AK": 0.0,
+      "prec_AK": null,
+      "sens_BKL": 0.5801886792452831,
+      "prec_BKL": 0.6,
+      "sens_DF": 0.0,
+      "prec_DF": null,
+      "sens_VASC": 0.0,
+      "prec_VASC": null,
+      "macro_auc": 0.9116432532647843,
+      "ece": 0.09518926273389752
+    },
+    "test": {
+      "accuracy": 0.5342820181112549,
+      "balanced_accuracy": 0.25840577489822525,
+      "macro_f1": 0.244198387478757,
+      "macro_precision": 0.3188958360945464,
+      "n": 3092,
+      "n_classes_present": 7,
+      "aurc": 0.3006654403057914,
+      "sens_MEL": 0.12768817204301075,
+      "prec_MEL": 0.8050847457627118,
+      "sens_NV": 0.94492525570417,
+      "prec_NV": 0.5340151178301468,
+      "sens_BCC": 0.48198970840480276,
+      "prec_BCC": 0.6069114470842333,
+      "sens_AK": 0.0,
+      "prec_AK": null,
+      "sens_BKL": 0.2542372881355932,
+      "prec_BKL": 0.2862595419847328,
+      "sens_DF": 0.0,
+      "prec_DF": null,
+      "sens_VASC": 0.0,
+      "prec_VASC": null,
+      "macro_auc": 0.7746344774982744,
+      "ece": 0.1790962282707975
+    },
+    "ph2": {
+      "accuracy": 0.82,
+      "balanced_accuracy": 0.55,
+      "macro_f1": 0.5403472931562819,
+      "macro_precision": 0.9081632653061225,
+      "n": 200,
+      "n_classes_present": 2,
+      "aurc": 0.042171320649706814,
+      "sens_MEL": 0.1,
+      "prec_MEL": 1.0,
+      "sens_NV": 1.0,
+      "prec_NV": 0.8163265306122449,
+      "macro_auc": 0.9140625,
+      "ece": 0.0839298616349697
+    },
+    "d7": {
+      "accuracy": 0.6124031007751938,
+      "balanced_accuracy": 0.24464779525897795,
+      "macro_f1": 0.23141754950135737,
+      "macro_precision": 0.28316935002981514,
+      "n": 387,
+      "n_classes_present": 6,
+      "aurc": 0.21279529400549976,
+      "sens_MEL": 0.1782178217821782,
+      "prec_MEL": 0.6923076923076923,
+      "sens_NV": 0.9771689497716894,
+      "prec_NV": 0.622093023255814,
+      "sens_BCC": 0.3125,
+      "prec_BCC": 0.38461538461538464,
+      "sens_BKL": 0.0,
+      "prec_BKL": 0.0,
+      "sens_DF": 0.0,
+      "prec_DF": null,
+      "sens_VASC": 0.0,
+      "prec_VASC": null,
+      "macro_auc": 0.8241047778136957,
+      "ece": 0.15585954052225257
+    }
+  },
+  "runtime_sec": 428.2047107219696
+}

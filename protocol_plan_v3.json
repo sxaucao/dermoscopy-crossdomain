@@ -1,0 +1,722 @@
+{
+  "protocol_version": "v3-preregistered-2026-12-26",
+  "frozen_before_new_gpu_experiments": true,
+  "rules": [
+    "All new experiments write only to skin_lesion_dg/results_v3_clean/ and never overwrite legacy results/.",
+    "Model checkpoint selection uses ONLY HAM10000 source validation (except exploratory legacy runs kept as historical reference).",
+    "The never-used 11,793 target-pool images are NEVER read with labels for training, checkpoint selection, hyperparameter choice or calibration until Task 5 (one-time final confirmation after protocol freeze).",
+    "Confirm-pool exclusion rule is purely unsupervised (image MD5 equality or cosine similarity >=0.96 to the 3,092 old test set): 560 images excluded, 11,233 images retained, fixed in results_v3_clean/confirm_pool_audit.json.",
+    "All post-hoc calibrations are fitted on source validation probabilities only (Saerens EM if included is explicitly labelled as unlabelled-target transductive, reported separately).",
+    "Primary calibration selection between smooth regularized log-b and alternatives is decided by 5-fold lesion-grouped CV on source validation (2,003 images, grouped by lesion_id), not by external test metrics.",
+    "All reported uncertainty intervals on external sets use lesion-level cluster bootstrap (resampling refined perceptual+metadata clusters) alongside multi-seed mean +/- SD.",
+    "Macro-F1 and macro-precision use labels=present (classes present in ground truth); AUC averaged over present classes; AURC reported in every main results table.",
+    "Once Task 5 runs on the confirm pool, NO further method/hyperparameter tuning is permitted based on its results; all configurations and comparisons are reported transparently."
+  ],
+  "calibration_candidates_source_only": [
+    "raw",
+    "smooth_logb_cv (L = -1/C sum_c log((1/n_c) sum_{i in c} softmax(log p + b)_c) + lambda||b||^2, L-BFGS-B analytic gradient, lambda in [0.001,0.003,0.01,0.03,0.1,0.3,1.0,3.0] via 5-fold GroupKFold on source val)",
+    "prior_logit_tau (1-param log p_c - tau*log(pi_train_c), tau grid 0..2 step 0.005 on source val bacc)",
+    "temp_nll (scalar T>0 by NLL on source val)",
+    "vector_scale_nll (z_c*a_c + b_c by NLL + tiny L2 on source val)",
+    "legacy_greedy_bdc (original coordinate ascent, reported for reference + 50 random class orders mean/SD sensitivity)"
+  ],
+  "experiments_queue": [
+    {
+      "tag": "unbase_s42",
+      "args": [
+        "--mode",
+        "single",
+        "--model-type",
+        "resnet34",
+        "--aug",
+        "base",
+        "--epochs",
+        "5",
+        "--class-balanced",
+        "1",
+        "--seed",
+        "42"
+      ]
+    },
+    {
+      "tag": "unbase_s43",
+      "args": [
+        "--mode",
+        "single",
+        "--model-type",
+        "resnet34",
+        "--aug",
+        "base",
+        "--epochs",
+        "5",
+        "--class-balanced",
+        "1",
+        "--seed",
+        "43"
+      ]
+    },
+    {
+      "tag": "unbase_s44",
+      "args": [
+        "--mode",
+        "single",
+        "--model-type",
+        "resnet34",
+        "--aug",
+        "base",
+        "--epochs",
+        "5",
+        "--class-balanced",
+        "1",
+        "--seed",
+        "44"
+      ]
+    },
+    {
+      "tag": "unbase_s45",
+      "args": [
+        "--mode",
+        "single",
+        "--model-type",
+        "resnet34",
+        "--aug",
+        "base",
+        "--epochs",
+        "5",
+        "--class-balanced",
+        "1",
+        "--seed",
+        "45"
+      ]
+    },
+    {
+      "tag": "m0_s42",
+      "args": [
+        "--mode",
+        "single",
+        "--model-type",
+        "resnet34",
+        "--aug",
+        "base",
+        "--epochs",
+        "5",
+        "--class-balanced",
+        "0",
+        "--seed",
+        "42"
+      ]
+    },
+    {
+      "tag": "m0_s43",
+      "args": [
+        "--mode",
+        "single",
+        "--model-type",
+        "resnet34",
+        "--aug",
+        "base",
+        "--epochs",
+        "5",
+        "--class-balanced",
+        "0",
+        "--seed",
+        "43"
+      ]
+    },
+    {
+      "tag": "m0_s44",
+      "args": [
+        "--mode",
+        "single",
+        "--model-type",
+        "resnet34",
+        "--aug",
+        "base",
+        "--epochs",
+        "5",
+        "--class-balanced",
+        "0",
+        "--seed",
+        "44"
+      ]
+    },
+    {
+      "tag": "unref_s42",
+      "args": [
+        "--mode",
+        "single",
+        "--model-type",
+        "resnet34",
+        "--aug",
+        "strong",
+        "--epochs",
+        "10",
+        "--class-balanced",
+        "1",
+        "--seed",
+        "42"
+      ]
+    },
+    {
+      "tag": "unref_s43",
+      "args": [
+        "--mode",
+        "single",
+        "--model-type",
+        "resnet34",
+        "--aug",
+        "strong",
+        "--epochs",
+        "10",
+        "--class-balanced",
+        "1",
+        "--seed",
+        "43"
+      ]
+    },
+    {
+      "tag": "unref_s44",
+      "args": [
+        "--mode",
+        "single",
+        "--model-type",
+        "resnet34",
+        "--aug",
+        "strong",
+        "--epochs",
+        "10",
+        "--class-balanced",
+        "1",
+        "--seed",
+        "44"
+      ]
+    },
+    {
+      "tag": "unref_s45",
+      "args": [
+        "--mode",
+        "single",
+        "--model-type",
+        "resnet34",
+        "--aug",
+        "strong",
+        "--epochs",
+        "10",
+        "--class-balanced",
+        "1",
+        "--seed",
+        "45"
+      ]
+    },
+    {
+      "tag": "subbal5_s42",
+      "args": [
+        "--mode",
+        "single",
+        "--model-type",
+        "resnet34",
+        "--aug",
+        "base",
+        "--epochs",
+        "5",
+        "--class-balanced",
+        "1",
+        "--subdomain-uniform",
+        "1",
+        "--seed",
+        "42"
+      ]
+    },
+    {
+      "tag": "subbal10_s42",
+      "args": [
+        "--mode",
+        "single",
+        "--model-type",
+        "resnet34",
+        "--aug",
+        "strong",
+        "--epochs",
+        "10",
+        "--class-balanced",
+        "1",
+        "--subdomain-uniform",
+        "1",
+        "--seed",
+        "42"
+      ]
+    },
+    {
+      "tag": "subbal10_s43",
+      "args": [
+        "--mode",
+        "single",
+        "--model-type",
+        "resnet34",
+        "--aug",
+        "strong",
+        "--epochs",
+        "10",
+        "--class-balanced",
+        "1",
+        "--subdomain-uniform",
+        "1",
+        "--seed",
+        "43"
+      ]
+    },
+    {
+      "tag": "subbal10_s44",
+      "args": [
+        "--mode",
+        "single",
+        "--model-type",
+        "resnet34",
+        "--aug",
+        "strong",
+        "--epochs",
+        "10",
+        "--class-balanced",
+        "1",
+        "--subdomain-uniform",
+        "1",
+        "--seed",
+        "44"
+      ]
+    },
+    {
+      "tag": "mix_s42",
+      "args": [
+        "--mode",
+        "single",
+        "--model-type",
+        "mixstyle",
+        "--aug",
+        "strong",
+        "--epochs",
+        "10",
+        "--class-balanced",
+        "1",
+        "--seed",
+        "42"
+      ]
+    },
+    {
+      "tag": "mix_s43",
+      "args": [
+        "--mode",
+        "single",
+        "--model-type",
+        "mixstyle",
+        "--aug",
+        "strong",
+        "--epochs",
+        "10",
+        "--class-balanced",
+        "1",
+        "--seed",
+        "43"
+      ]
+    },
+    {
+      "tag": "mix_s44",
+      "args": [
+        "--mode",
+        "single",
+        "--model-type",
+        "mixstyle",
+        "--aug",
+        "strong",
+        "--epochs",
+        "10",
+        "--class-balanced",
+        "1",
+        "--seed",
+        "44"
+      ]
+    },
+    {
+      "tag": "m2r_fullval_s42",
+      "args": [
+        "--mode",
+        "anchored4",
+        "--model-type",
+        "resnet34",
+        "--aug",
+        "strong",
+        "--epochs",
+        "10",
+        "--class-balanced",
+        "1",
+        "--anchor-p",
+        "0.5",
+        "--ckpt-select",
+        "full_val",
+        "--seed",
+        "42"
+      ]
+    },
+    {
+      "tag": "m2r_fullval_s43",
+      "args": [
+        "--mode",
+        "anchored4",
+        "--model-type",
+        "resnet34",
+        "--aug",
+        "strong",
+        "--epochs",
+        "10",
+        "--class-balanced",
+        "1",
+        "--anchor-p",
+        "0.5",
+        "--ckpt-select",
+        "full_val",
+        "--seed",
+        "43"
+      ]
+    },
+    {
+      "tag": "m2r_fullval_s44",
+      "args": [
+        "--mode",
+        "anchored4",
+        "--model-type",
+        "resnet34",
+        "--aug",
+        "strong",
+        "--epochs",
+        "10",
+        "--class-balanced",
+        "1",
+        "--anchor-p",
+        "0.5",
+        "--ckpt-select",
+        "full_val",
+        "--seed",
+        "44"
+      ]
+    },
+    {
+      "tag": "m2base_subval_s43",
+      "args": [
+        "--mode",
+        "anchored4",
+        "--model-type",
+        "resnet34",
+        "--aug",
+        "base",
+        "--epochs",
+        "5",
+        "--class-balanced",
+        "1",
+        "--anchor-p",
+        "0.5",
+        "--ckpt-select",
+        "own_subdomain",
+        "--seed",
+        "43"
+      ]
+    },
+    {
+      "tag": "m2base_subval_s44",
+      "args": [
+        "--mode",
+        "anchored4",
+        "--model-type",
+        "resnet34",
+        "--aug",
+        "base",
+        "--epochs",
+        "5",
+        "--class-balanced",
+        "1",
+        "--anchor-p",
+        "0.5",
+        "--ckpt-select",
+        "own_subdomain",
+        "--seed",
+        "44"
+      ]
+    },
+    {
+      "tag": "gdro_s42",
+      "args": [
+        "--mode",
+        "single",
+        "--model-type",
+        "groupdro",
+        "--aug",
+        "strong",
+        "--epochs",
+        "10",
+        "--class-balanced",
+        "1",
+        "--seed",
+        "42"
+      ]
+    },
+    {
+      "tag": "gdro_s43",
+      "args": [
+        "--mode",
+        "single",
+        "--model-type",
+        "groupdro",
+        "--aug",
+        "strong",
+        "--epochs",
+        "10",
+        "--class-balanced",
+        "1",
+        "--seed",
+        "43"
+      ]
+    },
+    {
+      "tag": "gdro_s44",
+      "args": [
+        "--mode",
+        "single",
+        "--model-type",
+        "groupdro",
+        "--aug",
+        "strong",
+        "--epochs",
+        "10",
+        "--class-balanced",
+        "1",
+        "--seed",
+        "44"
+      ]
+    },
+    {
+      "tag": "dann_s42",
+      "args": [
+        "--mode",
+        "single",
+        "--model-type",
+        "dann",
+        "--aug",
+        "strong",
+        "--epochs",
+        "10",
+        "--class-balanced",
+        "1",
+        "--seed",
+        "42"
+      ]
+    },
+    {
+      "tag": "dann_s43",
+      "args": [
+        "--mode",
+        "single",
+        "--model-type",
+        "dann",
+        "--aug",
+        "strong",
+        "--epochs",
+        "10",
+        "--class-balanced",
+        "1",
+        "--seed",
+        "43"
+      ]
+    },
+    {
+      "tag": "dann_s44",
+      "args": [
+        "--mode",
+        "single",
+        "--model-type",
+        "dann",
+        "--aug",
+        "strong",
+        "--epochs",
+        "10",
+        "--class-balanced",
+        "1",
+        "--seed",
+        "44"
+      ]
+    },
+    {
+      "tag": "leak_fix_s42",
+      "args": [
+        "--mode",
+        "leak_control",
+        "--aug",
+        "base",
+        "--epochs",
+        "5",
+        "--seed",
+        "42"
+      ]
+    },
+    {
+      "tag": "leak_fix_s43",
+      "args": [
+        "--mode",
+        "leak_control",
+        "--aug",
+        "base",
+        "--epochs",
+        "5",
+        "--seed",
+        "43"
+      ]
+    },
+    {
+      "tag": "leak_fix_s44",
+      "args": [
+        "--mode",
+        "leak_control",
+        "--aug",
+        "base",
+        "--epochs",
+        "5",
+        "--seed",
+        "44"
+      ]
+    },
+    {
+      "tag": "headstd_ref_s42",
+      "args": [
+        "--mode",
+        "single",
+        "--model-type",
+        "resnet34",
+        "--head",
+        "standard",
+        "--aug",
+        "strong",
+        "--epochs",
+        "10",
+        "--class-balanced",
+        "1",
+        "--seed",
+        "42"
+      ]
+    },
+    {
+      "tag": "headstd_ref_s43",
+      "args": [
+        "--mode",
+        "single",
+        "--model-type",
+        "resnet34",
+        "--head",
+        "standard",
+        "--aug",
+        "strong",
+        "--epochs",
+        "10",
+        "--class-balanced",
+        "1",
+        "--seed",
+        "43"
+      ]
+    },
+    {
+      "tag": "headstd_ref_s44",
+      "args": [
+        "--mode",
+        "single",
+        "--model-type",
+        "resnet34",
+        "--head",
+        "standard",
+        "--aug",
+        "strong",
+        "--epochs",
+        "10",
+        "--class-balanced",
+        "1",
+        "--seed",
+        "44"
+      ]
+    },
+    {
+      "tag": "headtemp_ref_s42",
+      "args": [
+        "--mode",
+        "single",
+        "--model-type",
+        "resnet34",
+        "--head",
+        "temp",
+        "--aug",
+        "strong",
+        "--epochs",
+        "10",
+        "--class-balanced",
+        "1",
+        "--seed",
+        "42"
+      ]
+    },
+    {
+      "tag": "headtemp_ref_s43",
+      "args": [
+        "--mode",
+        "single",
+        "--model-type",
+        "resnet34",
+        "--head",
+        "temp",
+        "--aug",
+        "strong",
+        "--epochs",
+        "10",
+        "--class-balanced",
+        "1",
+        "--seed",
+        "43"
+      ]
+    },
+    {
+      "tag": "headtemp_ref_s44",
+      "args": [
+        "--mode",
+        "single",
+        "--model-type",
+        "resnet34",
+        "--head",
+        "temp",
+        "--aug",
+        "strong",
+        "--epochs",
+        "10",
+        "--class-balanced",
+        "1",
+        "--seed",
+        "44"
+      ]
+    },
+    {
+      "tag": "edl_conv_s42",
+      "args": [
+        "--mode",
+        "anchored4",
+        "--model-type",
+        "evidential",
+        "--aug",
+        "base",
+        "--epochs",
+        "30",
+        "--class-balanced",
+        "1",
+        "--anchor-p",
+        "0.5",
+        "--ckpt-select",
+        "full_val",
+        "--edl-anneal-epochs",
+        "10",
+        "--seed",
+        "42"
+      ]
+    }
+  ]
+}
